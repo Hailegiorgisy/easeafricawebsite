@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <title>AI & Digital Health Solutions | EASE AFRICA — Sovereign Health Innovation</title>
+  <meta name="description" content="Homegrown, sovereign artificial intelligence for healthcare: HEPAI Hepatitis decision-support, SmartCare Adhere-ET predictive default prevention, and multilingual health NLP bots in 4 Ethiopian languages.">
+  <link rel="icon" type="image/png" href="./Ease Africa_files/easeafrica-logo-CYQNCWn3.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Ease Africa_files/css2" rel="stylesheet">
+  <link rel="stylesheet" crossorigin="" href="./Ease Africa_files/index-Lz2UWie1.css">
+  <style>
+    .hero-overlay {
+      background: linear-gradient(135deg, rgba(16, 42, 49, 0.95) 0%, rgba(16, 42, 49, 0.85) 60%, rgba(16, 42, 49, 0.7) 100%);
+    }
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .step-number {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.875rem;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body class="bg-background text-foreground font-sans antialiased selection:bg-primary/20 selection:text-primary">
+  <div id="root">
+    <main class="w-full min-h-screen bg-background text-foreground font-sans">
+      
+      <!-- Top Sticky Navigation -->
+      <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out bg-white/95 backdrop-blur-md py-4 shadow-sm border-b border-border/40">
+        <div class="container mx-auto px-4 md:px-6">
+          <div class="flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 z-50 group">
+              <div class="h-10 md:h-12 flex items-center justify-center overflow-hidden rounded-lg">
+                <img alt="EASE AFRICA Logo" class="h-full object-contain" src="./Ease Africa_files/easeafrica-logo-CYQNCWn3.jpg">
+              </div>
+              <div class="flex flex-col">
+                <span class="font-heading font-extrabold text-lg md:text-xl tracking-tight text-foreground group-hover:text-primary transition-colors">EASE AFRICA</span>
+                <span class="text-[10px] md:text-xs font-medium text-foreground/60 -mt-1 tracking-wider uppercase">ኢዝ አፍሪካ • AI Division</span>
+              </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden lg:flex items-center gap-6">
+              <div class="flex gap-5 xl:gap-6 items-center text-sm font-medium">
+                <a href="index.html" class="text-foreground/80 hover:text-primary transition-colors">Home</a>
+                <a href="#hepai" class="text-foreground/80 hover:text-primary transition-colors">HEPAI</a>
+                <a href="#smartcare" class="text-foreground/80 hover:text-primary transition-colors">SmartCare Adhere-ET</a>
+                <a href="#nlp" class="text-foreground/80 hover:text-primary transition-colors">Local Language NLP</a>
+                <a href="#sovereignty" class="text-foreground/80 hover:text-primary transition-colors">Data Sovereignty</a>
+                <a href="consultancy.html" class="text-foreground/80 hover:text-primary transition-colors">Consultancy Arm</a>
+              </div>
+              <a href="#demo" class="bg-primary hover:bg-primary/90 text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full transition-all shadow-sm hover:shadow-md">
+                Request Platform Demo
+              </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobileMenuBtn" aria-label="Toggle navigation menu" class="lg:hidden z-50 p-2 text-foreground focus:outline-none focus:ring-2 focus:ring-primary rounded-lg">
+              <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
+              <svg id="closeIcon" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x hidden"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobileMenu" class="fixed inset-0 bg-background/98 backdrop-blur-2xl z-40 flex flex-col items-center justify-center transition-all duration-300 lg:hidden opacity-0 invisible pointer-events-none">
+          <div class="flex flex-col items-center gap-5 text-lg font-medium">
+            <a href="index.html" class="nav-mobile-link text-foreground hover:text-primary">Home</a>
+            <a href="#hepai" class="nav-mobile-link text-foreground hover:text-primary">HEPAI Hepatitis Platform</a>
+            <a href="#smartcare" class="nav-mobile-link text-foreground hover:text-primary">SmartCare Adhere-ET</a>
+            <a href="#nlp" class="nav-mobile-link text-foreground hover:text-primary">Local Language Health NLP</a>
+            <a href="#sovereignty" class="nav-mobile-link text-foreground hover:text-primary">Health Data Sovereignty</a>
+            <a href="consultancy.html" class="nav-mobile-link text-foreground hover:text-primary">Technical Consultancy Arm →</a>
+            <a href="#demo" class="nav-mobile-link bg-primary text-white px-8 py-3 rounded-full mt-4">Request Demo</a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Rich Visual Hero Section with Background Photo -->
+      <section class="relative pt-32 pb-20 md:pb-28 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+          <img alt="Medical research and clinical technology in Ethiopia" class="w-full h-full object-cover object-center" src="./Ease Africa_files/hero-bg-B_eUhHPl.jpg">
+          <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="container relative z-10 mx-auto px-4 md:px-6">
+          <div class="max-w-3xl">
+            <!-- Breadcrumbs -->
+            <div class="flex items-center gap-2 text-xs md:text-sm text-white/70 mb-4">
+              <a href="index.html" class="hover:text-white transition-colors">Home</a>
+              <span>/</span>
+              <span class="text-white font-medium">AI &amp; Digital Health Solutions</span>
+            </div>
+
+            <div class="badge-pill bg-primary/20 text-white border border-primary/40 mb-5">
+              <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+              Pillar I: Technological Innovations &amp; Sovereign AI
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold font-heading text-white leading-[1.15] mb-6">
+              Sovereign Clinical AI &amp; <br class="hidden sm:inline">Digital Health Architectures
+            </h1>
+
+            <p class="text-base sm:text-lg md:text-xl text-white/90 leading-relaxed mb-8">
+              Engineered and maintained entirely within Ethiopia by practicing physicians, public health data scientists, and software engineers to operate reliably in low-bandwidth, multilingual clinical environments with strict data sovereignty.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
+              <div class="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-white">
+                <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">100% Homegrown</div>
+                <p class="text-xs text-white/75">Data hosted in Ethiopia under national standards</p>
+              </div>
+              <div class="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-white">
+                <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">4 Local Languages</div>
+                <p class="text-xs text-white/75">Anywaa, Nuer, Amharic &amp; Afaan Oromoo</p>
+              </div>
+              <div class="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-white col-span-2 sm:col-span-1">
+                <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">Zero Vendor Fees</div>
+                <p class="text-xs text-white/75">Eliminates foreign recurring licensing costs</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Platform 1: HEPAI -->
+      <section id="hepai" class="py-20 md:py-24 bg-white border-b border-border">
+        <div class="container mx-auto px-4 md:px-6">
+          
+          <div class="grid lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
+            
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary font-semibold text-xs uppercase tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-primary"></span>
+                Flagship Clinical Platform
+              </div>
+              
+              <h2 class="text-3xl md:text-4xl font-bold font-heading text-foreground leading-tight">
+                HEPAI: Hepatitis Comprehensive Care Solution
+              </h2>
+              
+              <p class="text-sm md:text-base text-foreground/80 leading-relaxed">
+                Viral hepatitis (Hepatitis B &amp; C) remains one of Africa’s most underdiagnosed and undertreated epidemics. <strong>HEPAI</strong> is an AI-powered clinical decision-support and care-management platform designed to manage the full cascade of viral hepatitis care across decentralized public health tiers.
+              </p>
+
+              <!-- Step-by-Step Flow -->
+              <div class="space-y-4 pt-2">
+                <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-muted/40 border border-border">
+                  <div class="step-number bg-primary text-white">1</div>
+                  <div>
+                    <h4 class="font-heading font-bold text-sm text-foreground">Hub-and-Spoke Decentralization</h4>
+                    <p class="text-xs text-foreground/70 mt-0.5 leading-relaxed">
+                      Connects primary health center screening spokes with regional referral teaching hospital hubs for timely sample logistics, tele-consultation, and specialist sign-off.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-muted/40 border border-border">
+                  <div class="step-number bg-primary text-white">2</div>
+                  <div>
+                    <h4 class="font-heading font-bold text-sm text-foreground">Automated Biomarker Synthesis &amp; Staging</h4>
+                    <p class="text-xs text-foreground/70 mt-0.5 leading-relaxed">
+                      Synthesizes HBsAg, HBV DNA viral load, ALT enzymes, and fibrosis scores (APRI and FIB-4) against WHO and Ethiopian national treatment guidelines to determine antiviral eligibility.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-muted/40 border border-border">
+                  <div class="step-number bg-primary text-white">3</div>
+                  <div>
+                    <h4 class="font-heading font-bold text-sm text-foreground">Closed-Loop Linkage &amp; Household Tracing</h4>
+                    <p class="text-xs text-foreground/70 mt-0.5 leading-relaxed">
+                      Automates patient follow-up reminders in local languages, coordinates household contact screening, and tracks timely birth-dose Hepatitis B vaccination for newborns.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Visual Showcase with Real Image -->
+            <div class="lg:col-span-6">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-border">
+                <img alt="Clinicians utilizing digital health tools in hospital setting" class="w-full h-80 md:h-[460px] object-cover" src="./Ease Africa_files/program-1-BAvPXerW.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/20 to-transparent flex flex-col justify-end p-6 md:p-8 text-white">
+                  <span class="text-xs font-bold uppercase tracking-wider text-primary-foreground mb-1">Clinical Impact</span>
+                  <h4 class="text-xl font-bold font-heading mb-2">Decentralized Primary-to-Tertiary Linkage</h4>
+                  <p class="text-xs text-white/80 leading-relaxed">
+                    Tested and refined in partnership with Ethiopian public hospitals to ensure frontline health officers make guideline-adherent antiviral treatment decisions with zero delay.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Platform 2: SmartCare Adhere-ET -->
+      <section id="smartcare" class="py-20 md:py-24 bg-muted/30 border-b border-border">
+        <div class="container mx-auto px-4 md:px-6">
+          
+          <div class="grid lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
+            
+            <!-- Visual Showcase with Real Image -->
+            <div class="lg:col-span-6 order-2 lg:order-1">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-border">
+                <img alt="Community health outreach and patient engagement in Ethiopia" class="w-full h-80 md:h-[460px] object-cover" src="./Ease Africa_files/program-2-B0JlhtLd.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/20 to-transparent flex flex-col justify-end p-6 md:p-8 text-white">
+                  <span class="text-xs font-bold uppercase tracking-wider text-secondary mb-1">Telecommunications Bridge</span>
+                  <h4 class="text-xl font-bold font-heading mb-2">Ethio Telecom IVR &amp; SMS Integration</h4>
+                  <p class="text-xs text-white/80 leading-relaxed">
+                    Direct integration with domestic carrier networks to reach chronic disease patients without requiring expensive smartphones or mobile internet data.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Content -->
+            <div class="lg:col-span-6 space-y-6 order-1 lg:order-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/15 text-secondary font-semibold text-xs uppercase tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                Predictive Adherence Engine
+              </div>
+              
+              <h2 class="text-3xl md:text-4xl font-bold font-heading text-foreground leading-tight">
+                SmartCare Adhere-ET &amp; TB-Guard
+              </h2>
+              
+              <p class="text-sm md:text-base text-foreground/80 leading-relaxed">
+                Treatment interruption is the primary driver of catastrophic drug resistance and mortality in chronic non-communicable diseases (hypertension, diabetes) and Tuberculosis. <strong>SmartCare Adhere-ET</strong> uses machine learning to identify patients at high risk of default before they miss critical clinical appointments.
+              </p>
+
+              <!-- Technical Highlights -->
+              <div class="space-y-4 pt-2">
+                <div class="p-5 rounded-2xl bg-white border border-border shadow-sm">
+                  <h4 class="font-heading font-bold text-sm text-foreground mb-1 flex items-center gap-2">
+                    <span class="text-secondary font-bold">✦</span> Predictive Default Risk Stratification
+                  </h4>
+                  <p class="text-xs text-foreground/70 leading-relaxed">
+                    Continuously calculates risk trajectories using Medication Possession Ratio (MPR), pharmacy refill consistency, and historical revisit intervals to trigger proactive provider outreach.
+                  </p>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-white border border-border shadow-sm">
+                  <h4 class="font-heading font-bold text-sm text-foreground mb-1 flex items-center gap-2">
+                    <span class="text-secondary font-bold">✦</span> Multi-Channel Domestic Carrier Telecommunications
+                  </h4>
+                  <p class="text-xs text-foreground/70 leading-relaxed">
+                    Dispatches automated voice response (IVR) phone calls in local languages, automated SMS text alerts, and low-bandwidth Telegram bot notifications to patients and family treatment supporters.
+                  </p>
+                </div>
+
+                <div class="p-5 rounded-2xl bg-white border border-border shadow-sm">
+                  <h4 class="font-heading font-bold text-sm text-foreground mb-1 flex items-center gap-2">
+                    <span class="text-secondary font-bold">✦</span> Mitigating Multi-Drug Resistant TB (MDR-TB)
+                  </h4>
+                  <p class="text-xs text-foreground/70 leading-relaxed">
+                    Built specifically to intercept defaults during the vulnerable continuation phase of tuberculosis therapy, directly preventing the emergence of costly, life-threatening MDR-TB strains.
+                  </p>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Platform 3: Conversational AI & NLP -->
+      <section id="nlp" class="py-20 md:py-24 bg-white border-b border-border">
+        <div class="container mx-auto px-4 md:px-6">
+          
+          <div class="grid lg:grid-cols-12 gap-12 items-center max-w-6xl mx-auto">
+            
+            <div class="lg:col-span-6 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-600 font-semibold text-xs uppercase tracking-wide">
+                <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+                Indigenous NLP Architecture
+              </div>
+              
+              <h2 class="text-3xl md:text-4xl font-bold font-heading text-foreground leading-tight">
+                Conversational AI &amp; Local Language Health Bots
+              </h2>
+              
+              <p class="text-sm md:text-base text-foreground/80 leading-relaxed">
+                Language barriers and stigma often prevent vulnerable young people and remote communities from accessing accurate healthcare information. EASE Africa designs and deploys private, offline-capable conversational AI assistants in 4 indigenous Ethiopian languages.
+              </p>
+
+              <!-- Language Cards Grid -->
+              <div class="grid grid-cols-2 gap-3 pt-2">
+                <div class="p-4 rounded-xl bg-muted/40 border border-border text-center">
+                  <h4 class="font-heading font-bold text-sm text-foreground">Anywaa</h4>
+                  <p class="text-[11px] text-foreground/60 mt-0.5">Gambella &amp; Cross-Border</p>
+                </div>
+                <div class="p-4 rounded-xl bg-muted/40 border border-border text-center">
+                  <h4 class="font-heading font-bold text-sm text-foreground">Nuer</h4>
+                  <p class="text-[11px] text-foreground/60 mt-0.5">Refugee &amp; Host Settings</p>
+                </div>
+                <div class="p-4 rounded-xl bg-muted/40 border border-border text-center">
+                  <h4 class="font-heading font-bold text-sm text-foreground">Amharic</h4>
+                  <p class="text-[11px] text-foreground/60 mt-0.5">National Primary Care</p>
+                </div>
+                <div class="p-4 rounded-xl bg-muted/40 border border-border text-center">
+                  <h4 class="font-heading font-bold text-sm text-foreground">Afaan Oromoo</h4>
+                  <p class="text-[11px] text-foreground/60 mt-0.5">Regional Healthcare Delivery</p>
+                </div>
+              </div>
+
+              <div class="p-5 rounded-2xl bg-muted/30 border border-border text-xs text-foreground/80 space-y-2">
+                <div class="font-bold text-foreground text-sm">Key Specialized Modules:</div>
+                <div>• <strong>Adolescent SRHR:</strong> Confidential guidance on reproductive health and HIV prevention.</div>
+                <div>• <strong>Mental Health Triage:</strong> Empathetic, culturally grounded screening and referral.</div>
+                <div>• <strong>Frontline HEW Job-Aids:</strong> Clinical triage support for remote health posts without web connectivity.</div>
+              </div>
+            </div>
+
+            <!-- Real Image Showcase -->
+            <div class="lg:col-span-6">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-border">
+                <img alt="Community health education and training in Ethiopia" class="w-full h-80 md:h-[460px] object-cover" src="./Ease Africa_files/photo_2025-08-17_16-56-30.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/20 to-transparent flex flex-col justify-end p-6 md:p-8 text-white">
+                  <span class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-1">Field Tested</span>
+                  <h4 class="text-xl font-bold font-heading mb-2">Private &amp; Offline-First Health Counseling</h4>
+                  <p class="text-xs text-white/80 leading-relaxed">
+                    Designed for on-device inference so rural health extension workers can deliver confidential consultations even when telecommunications infrastructure is unavailable.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Section 4: Data Sovereignty Architecture -->
+      <section id="sovereignty" class="py-20 md:py-24 bg-muted/40 border-b border-border">
+        <div class="container mx-auto px-4 md:px-6 max-w-5xl mx-auto">
+          
+          <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-bold uppercase tracking-wider text-primary mb-2 block">Institutional Guardrails</span>
+            <h2 class="text-3xl md:text-4xl font-bold font-heading text-foreground mb-3">
+              National Health Data Sovereignty
+            </h2>
+            <p class="text-sm md:text-base text-foreground/70">
+              Upholding the Federal Ministry of Health's mandate for indigenous health security and local technological resilience.
+            </p>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white p-6 rounded-2xl border border-border shadow-sm">
+              <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center font-bold text-lg mb-4">🇪🇹</div>
+              <h3 class="font-heading font-bold text-base text-foreground mb-2">100% Domestic Residency</h3>
+              <p class="text-xs text-foreground/70 leading-relaxed">
+                All patient databases and inference engines are hosted within Ethiopian sovereign data centers, ensuring sensitive health records never leave national borders.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-border shadow-sm">
+              <div class="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center font-bold text-lg mb-4">🛡️</div>
+              <h3 class="font-heading font-bold text-base text-foreground mb-2">Ethical Clinical Guardrails</h3>
+              <p class="text-xs text-foreground/70 leading-relaxed">
+                Engineered with strict clinical boundaries and audited by senior medical faculty to guarantee algorithmic transparency, safety, and zero clinical hallucination.
+              </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl border border-border shadow-sm">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-600 flex items-center justify-center font-bold text-lg mb-4">💰</div>
+              <h3 class="font-heading font-bold text-base text-foreground mb-2">Zero Foreign Currency Burden</h3>
+              <p class="text-xs text-foreground/70 leading-relaxed">
+                No reliance on recurrent foreign SaaS subscriptions, dollar-denominated cloud licenses, or external vendor lock-in, protecting national health budgets.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Demo Request Form -->
+      <section id="demo" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-4 md:px-6 max-w-2xl mx-auto">
+          <div class="bg-background rounded-3xl p-8 md:p-10 border border-border shadow-lg">
+            <div class="text-center mb-6">
+              <h2 class="text-2xl md:text-3xl font-bold font-heading text-foreground mb-2">Request a Platform Demonstration</h2>
+              <p class="text-xs md:text-sm text-foreground/70">
+                Are you a health facility director, regional health bureau officer, or academic partner? Request an interactive walkthrough with our technical architects.
+              </p>
+            </div>
+            
+            <form id="demo-form" class="space-y-4" action="/api/demo-request" method="POST">
+              <div id="demo-form-status" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+              <div class="grid md:grid-cols-2 gap-4">
+                <div class="space-y-1">
+                  <label for="demo-name" class="text-xs font-semibold text-foreground/80">Full Name</label>
+                  <input id="demo-name" name="name" required class="w-full px-3.5 py-2.5 rounded-xl border border-border bg-white text-sm outline-none focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Dr. / Ato / W/ro..." type="text">
+                </div>
+                <div class="space-y-1">
+                  <label for="demo-email" class="text-xs font-semibold text-foreground/80">Official Email</label>
+                  <input id="demo-email" name="email" required class="w-full px-3.5 py-2.5 rounded-xl border border-border bg-white text-sm outline-none focus:ring-2 focus:ring-primary/20 transition-all" placeholder="name@domain.gov.et" type="email">
+                </div>
+              </div>
+
+              <div class="space-y-1">
+                <label for="demo-org" class="text-xs font-semibold text-foreground/80">Health Facility / Agency / Regional Bureau</label>
+                <input id="demo-org" name="organization" required class="w-full px-3.5 py-2.5 rounded-xl border border-border bg-white text-sm outline-none focus:ring-2 focus:ring-primary/20 transition-all" placeholder="e.g. Hawassa Specialized Hospital / Oromia Health Bureau" type="text">
+              </div>
+
+              <div class="space-y-1">
+                <label for="demo-platform" class="text-xs font-semibold text-foreground/80">Platform of Interest</label>
+                <select id="demo-platform" name="platform" class="w-full px-3.5 py-2.5 rounded-xl border border-border bg-white text-sm outline-none focus:ring-2 focus:ring-primary/20 transition-all">
+                  <option value="HEPAI Clinical Cascade (Hepatitis B)">HEPAI Clinical Cascade (Hepatitis B Staging & Linkage)</option>
+                  <option value="SmartCare Adhere-ET & TB-Guard">SmartCare Adhere-ET & TB-Guard (Predictive Retention & IVR)</option>
+                  <option value="Conversational Health NLP (Indigenous Languages)">Conversational Health NLP (Anywaa, Nuer, Amharic, Afaan Oromoo)</option>
+                  <option value="Health Data Sovereignty Architecture Consulting">Health Data Sovereignty Architecture Consulting</option>
+                </select>
+              </div>
+
+              <div class="space-y-1">
+                <label for="demo-notes" class="text-xs font-semibold text-foreground/80">Implementation Context / Timeline</label>
+                <textarea id="demo-notes" name="notes" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-border bg-white text-sm outline-none resize-none focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Tell us about your target facility or regional rollout needs..."></textarea>
+              </div>
+
+              <button id="demo-submit-btn" type="submit" class="w-full py-3 rounded-xl bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-sm transition-all shadow-sm hover:shadow cursor-pointer flex items-center justify-center gap-2">
+                <span>Request Platform Walkthrough</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              </button>
+            </form>
+            <script>
+              document.getElementById('demo-form').addEventListener('submit', async function(e) {
+                e.preventDefault();
+                const form = this;
+                const btn = document.getElementById('demo-submit-btn');
+                const status = document.getElementById('demo-form-status');
+                const origBtnHtml = btn.innerHTML;
+                
+                btn.disabled = true;
+                btn.innerHTML = '<span class="animate-pulse">Submitting request...</span>';
+                status.className = 'hidden';
+                
+                const payload = {
+                  name: form.name.value,
+                  email: form.email.value,
+                  organization: form.organization.value,
+                  platform: form.platform.value,
+                  notes: form.notes.value
+                };
+                
+                try {
+                  const res = await fetch('/api/demo-request', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                    body: JSON.stringify(payload)
+                  });
+                  const data = await res.json();
+                  if (res.ok && data.success) {
+                    status.className = 'block p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200';
+                    status.innerHTML = '<strong>Success!</strong> ' + data.message;
+                    form.reset();
+                  } else {
+                    throw new Error(data.message || 'Submission failed');
+                  }
+                } catch (err) {
+                  status.className = 'block p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-800 border border-rose-200';
+                  status.innerHTML = '<strong>Submission error:</strong> ' + err.message + '. Please email our AI desk directly at <a href="mailto:admin@easeafrica.org.et" class="underline font-semibold">admin@easeafrica.org.et</a>.';
+                } finally {
+                  btn.disabled = false;
+                  btn.innerHTML = origBtnHtml;
+                }
+              });
+            </script>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="bg-foreground text-white/80 py-10 border-t border-white/10 text-xs">
+        <div class="container mx-auto px-4 md:px-6 text-center space-y-3">
+          <p>© 2026 EASE AFRICA (ኢዝ አፍሪካ). All rights reserved. FDRE ACSO Registration No. 1113/2019 (Reg. #6510).</p>
+          <div class="flex flex-wrap justify-center gap-4 text-white/60">
+            <a href="index.html" class="hover:text-white">Home</a>
+            <span>•</span>
+            <a href="consultancy.html" class="hover:text-white">Consultancy Practice Page</a>
+            <span>•</span>
+            <a href="index.html#team" class="hover:text-white">Leadership &amp; Board</a>
+            <span>•</span>
+            <a href="index.html#contact" class="hover:text-white">Contact Headquarters</a>
+          </div>
+          <p class="text-white/40 text-[11px]">Direct AI Division Inquiries: <a href="mailto:matyas.demesew@easeafrica.org.et" class="text-primary hover:underline">matyas.demesew@easeafrica.org.et</a> | +251-921-319-216</p>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIcon = document.getElementById('menuIcon');
+      const closeIcon = document.getElementById('closeIcon');
+      const navLinks = document.querySelectorAll('.nav-mobile-link');
+
+      function toggleMenu() {
+        const isHidden = mobileMenu.classList.contains('opacity-0');
+        if (isHidden) {
+          mobileMenu.classList.remove('opacity-0', 'invisible', 'pointer-events-none');
+          menuIcon.classList.add('hidden');
+          closeIcon.classList.remove('hidden');
+          document.body.style.overflow = 'hidden';
+        } else {
+          mobileMenu.classList.add('opacity-0', 'invisible', 'pointer-events-none');
+          menuIcon.classList.remove('hidden');
+          closeIcon.classList.add('hidden');
+          document.body.style.overflow = '';
+        }
+      }
+
+      if (mobileBtn) mobileBtn.addEventListener('click', toggleMenu);
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('opacity-0', 'invisible', 'pointer-events-none');
+          menuIcon.classList.remove('hidden');
+          closeIcon.classList.add('hidden');
+          document.body.style.overflow = '';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
