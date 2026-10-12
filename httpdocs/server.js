@@ -701,7 +701,7 @@ const server = http.createServer((req, res) => {
   // ---------------------------------------------------------------------------
   let decoded = pathname;
   try { decoded = decodeURIComponent(pathname); } catch (e) {}
-  let safePath = path.normalize(decoded).replace(/^(\.\.[\/\])+/, '');
+  let safePath = path.normalize(decoded).replace(/^(\.\.[/\\])+/, '');
   if (safePath === '/' || safePath === '') {
     safePath = 'public/index.html';
   }

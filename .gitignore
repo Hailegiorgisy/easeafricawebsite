@@ -1,1 +1,8 @@
 .env
+/node_modules
+node_modules
+# Create or update .gitignore
+echo ".env" >> .gitignore
+echo "*.log" >> .gitignore
+echo "node_modules/" >> .gitignore
+echo "vendor/" >> .gitignore
