@@ -5,8 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EASE AFRICA | Healthy African Families — Sovereign Health AI & Public Health Solutions</title>
   <meta name="description" content="EASE AFRICA is an indigenous Ethiopian Civil Society Organization advancing sovereign healthcare artificial intelligence, clinical epidemiology, and technical consultancy.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EASE AFRICA | Healthy African Families — Sovereign Health AI &amp; Public Health Solutions">
+  <meta property="og:description" content="Indigenous Ethiopian Civil Society Organization advancing sovereign healthcare AI, clinical epidemiology, and technical consultancy.">
+  <meta property="og:image" content="./Ease Africa_files/activity-hero-community-work.jpg">
   <link rel="icon" type="image/png" href="./Ease Africa_files/easeafrica-logo.png">
   <link rel="stylesheet" href="./Ease Africa_files/index-Lz2UWie1.css">
+  <link rel="stylesheet" href="./site-enhancements.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "EASE AFRICA",
+    "alternateName": "Healthy African Families",
+    "url": "https://easeafrica.org.et",
+    "email": "admin@easeafrica.org.et",
+    "telephone": "+251-921-319-216",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Bole Sub-City",
+      "addressLocality": "Addis Ababa",
+      "addressCountry": "ET"
+    }
+  }
+  </script>
   <style>
     :root {
       --primary: #0f4044;
@@ -32,76 +54,125 @@
 <body>
 
   <!-- Navigation Bar -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA Logo" class="h-12 w-auto object-contain" onerror="this.src='./Ease Africa_files/easeafrica-logo-CYQNCWn3.jpg'">
-        <div>
-          <span class="font-extrabold text-xl tracking-tight block text-[#0f4044]">EASE AFRICA</span>
-          <span class="text-[10px] tracking-widest uppercase text-muted-foreground block font-semibold">Health AI & Public Health</span>
-        </div>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="index.html">
+        <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA">
+        <span class="site-brand-copy"><strong>EASE AFRICA</strong><small>Health AI &amp; Public Health</small></span>
       </a>
-      <nav class="hidden md:flex items-center gap-6">
-        <a href="index.html" class="nav-link active text-[#0f4044] font-semibold">Home</a>
-        <a href="about.html" class="nav-link">About & Governance</a>
-        <a href="ai-solutions.html" class="nav-link">AI Solutions</a>
-        <a href="consultancy.html" class="nav-link">Consultancy Firm</a>
-        <a href="programs.html" class="nav-link">Programs & Impact</a>
-        <a href="#contact" class="nav-link">Contact</a>
+      <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-menu-label>Menu</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html">Programs &amp; Impact</a>
+        <button type="button" class="lang-toggle-btn" data-lang-toggle aria-pressed="false" title="Switch between English and Amharic">አማ / EN</button>
+        <a href="#contact" class="site-nav-cta" data-i18n-am="ከእኛ ጋር ይስሩ">Partner with us</a>
       </nav>
-      <div class="flex items-center gap-3">
-        <a href="admin.html" class="text-xs font-semibold px-4 py-2 rounded-lg border border-border text-slate-700 hover:bg-slate-50 transition-all">Portal Login</a>
-        <a href="#contact" class="text-xs font-semibold px-4 py-2.5 rounded-lg bg-[#0f4044] text-white hover:bg-[#0c3336] transition-all shadow-sm">Get in Touch</a>
-      </div>
     </div>
   </header>
 
-  <!-- Clean Split Hero Section -->
-  <section class="py-16 md:py-24 bg-gradient-to-b from-[#f8fafc] to-white border-b border-border">
+  <!-- First Section: Animated Green & Gold Achievements Banner -->
+  <section id="achievements" class="achievements-banner py-6" aria-label="EASE AFRICA achievements and impact">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="text-[11px] font-bold uppercase tracking-widest text-amber-200">Proven Impact &amp; Milestones</span>
+        <span class="text-[11px] font-semibold text-amber-300">ACSO Reg. No. 6510 · Ethiopia</span>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">
+        <div class="achievement-card achievement-card--gold rounded-xl border p-3.5 text-center shadow-md" style="--stagger:0;">
+          <div class="text-xl sm:text-2xl font-extrabold text-[#0f4044]" data-count-target="100000" data-count-prefix="$" data-count-suffix="+">$100,000+</div>
+          <div class="text-[11px] font-bold text-amber-900 mt-0.5">Generated</div>
+        </div>
+        <div class="achievement-card achievement-card--green rounded-xl border p-3.5 text-center shadow-md" style="--stagger:1;">
+          <div class="text-xl sm:text-2xl font-extrabold text-amber-300" data-count-target="200000" data-count-suffix="+">200,000+</div>
+          <div class="text-[11px] font-semibold text-emerald-100 mt-0.5">People Reached</div>
+        </div>
+        <div class="achievement-card achievement-card--gold rounded-xl border p-3.5 text-center shadow-md" style="--stagger:2;">
+          <div class="text-xl sm:text-2xl font-extrabold text-[#0f4044]" data-count-target="6000" data-count-suffix="+">6,000+</div>
+          <div class="text-[11px] font-bold text-amber-900 mt-0.5">Providers Addressed</div>
+        </div>
+        <div class="achievement-card achievement-card--green rounded-xl border p-3.5 text-center shadow-md" style="--stagger:3;">
+          <div class="text-xl sm:text-2xl font-extrabold text-amber-300" data-count-target="12">12</div>
+          <div class="text-[11px] font-semibold text-emerald-100 mt-0.5">Scholarly Outputs</div>
+        </div>
+        <div class="achievement-card achievement-card--gold rounded-xl border p-3.5 text-center shadow-md" style="--stagger:4;">
+          <div class="text-xl sm:text-2xl font-extrabold text-[#0f4044]" data-count-target="400" data-count-suffix="+">400+</div>
+          <div class="text-[11px] font-bold text-amber-900 mt-0.5">Social Campaigns</div>
+        </div>
+        <div class="achievement-card achievement-card--green rounded-xl border p-3.5 text-center shadow-md" style="--stagger:5;">
+          <div class="text-xl sm:text-2xl font-extrabold text-amber-300" data-count-target="20" data-count-suffix="+">20+</div>
+          <div class="text-[11px] font-semibold text-emerald-100 mt-0.5">Digital Solutions</div>
+        </div>
+        <div class="achievement-card achievement-card--gold rounded-xl border p-3.5 text-center shadow-md col-span-2 sm:col-span-1" style="--stagger:6;">
+          <div class="text-xl sm:text-2xl font-extrabold text-[#0f4044]" data-count-target="3" data-count-suffix=" AI CDSS">3 AI CDSS</div>
+          <div class="text-[11px] font-bold text-amber-900 mt-0.5">Under Review</div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2">
+        <span class="partner-badge">Addis Ababa University (AAU)</span>
+        <span class="partner-badge">AACAHB Pre-MoU</span>
+        <span class="partner-badge">Victory College of Health Science</span>
+        <span class="partner-badge">5 Gambella Refugee Camps</span>
+        <span class="partner-badge">Ethio Telecom IVR Bridge</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- High-Impact Deep Green & Gold Hero Section -->
+  <section class="home-hero">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-7">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold uppercase tracking-wider mb-6">
-            <span>🇪🇹 Indigenous Sovereign Health AI</span>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-200 border border-amber-400/40 text-xs font-bold uppercase tracking-wider mb-4">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+            <span data-i18n-am="የኢትዮጵያ የጤና አርቴፊሻል ኢንተለጀንስ">Indigenous Ethiopian Health AI</span>
             <span>•</span>
-            <span>ACSO Reg. No. 7183</span>
+            <span>ACSO Reg. No. 6510</span>
           </div>
-          <h1 class="text-3xl sm:text-5xl font-extrabold text-[#0f4044] tracking-tight leading-[1.15] mb-6">
-            Pioneering Artificial Intelligence for African Health & Resilient Systems
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-[1.12] mb-4" data-i18n-am="ለአፍሪካ ጤና እና ጠንካራ የጤና ሥርዓት ፈር ቀዳጅ አርቴፊሻል ኢንተለጀንስ">
+            Sovereign <span class="home-hero-highlight">Health AI</span> for Resilient African Families
           </h1>
-          <p class="text-base sm:text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl">
+          <p class="text-sm sm:text-base text-white/85 leading-relaxed mb-6 max-w-2xl" data-i18n-am="ኢዝ አፍሪካ (EASE AFRICA) የመጀመሪያ ደረጃ የጤና ተቋማትን ከክሊኒካል ውሳኔ ሰጪ ቴክኖሎጂ፣ ከኤፒዲሚዮሎጂ ምርምር እና በአማርኛ፣ ኦሮምኛ፣ አኝዋክ እና ኑዌር ቋንቋዎች ከሚሰሩ የጤና ቦቶች ጋር ያገናኛል።">
             EASE AFRICA bridges decentralized primary healthcare clinics with clinical decision support, epidemiological biostatistics, and localized indigenous language AI bots across Ethiopia.
           </p>
-          <div class="flex flex-wrap items-center gap-4 mb-10">
-            <a href="ai-solutions.html" class="hero-btn-primary">
-              <span>Explore AI Platforms</span>
+          <div class="flex flex-wrap items-center gap-3 mb-6">
+            <a href="ai-solutions.html" class="hero-btn-primary" style="background:linear-gradient(135deg,#d97706 0%,#b45309 100%);border-color:#fde68a;">
+              <span data-i18n-am="የAI መድረኮችን ይመልከቱ">Explore AI Platforms</span>
               <span>→</span>
             </a>
-            <a href="consultancy.html" class="hero-btn-secondary">
-              <span>Commercial Advisory Firm</span>
+            <a href="consultancy.html" class="hero-btn-secondary" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(253,230,138,0.4);">
+              <span data-i18n-am="የቴክኒክ አማካሪ ድርጅት">Commercial Advisory Firm</span>
             </a>
           </div>
-          <div class="grid grid-cols-3 gap-6 pt-6 border-t border-border max-w-lg">
-            <div>
-              <div class="text-2xl font-extrabold text-[#0f4044]">+60%</div>
-              <div class="text-xs text-slate-500 mt-1">YoY Advisory Growth</div>
+          <div class="grid grid-cols-3 gap-3 max-w-xl" aria-label="EASE AFRICA at a glance">
+            <div class="home-stat-chip">
+              <div class="text-base sm:text-lg font-extrabold text-amber-300">4 Languages</div>
+              <div class="text-[11px] text-white/75 mt-0.5">Amharic, Oromoo, Anywaa, Nuer</div>
             </div>
-            <div>
-              <div class="text-2xl font-extrabold text-[#0f4044]">4</div>
-              <div class="text-xs text-slate-500 mt-1">Local Languages</div>
+            <div class="home-stat-chip">
+              <div class="text-base sm:text-lg font-extrabold text-amber-300">Clinical AI</div>
+              <div class="text-[11px] text-white/75 mt-0.5">HEPAI, SmartCare &amp; ECG</div>
             </div>
-            <div>
-              <div class="text-2xl font-extrabold text-[#0f4044]">92%+</div>
-              <div class="text-xs text-slate-500 mt-1">Treatment Retention</div>
+            <div class="home-stat-chip">
+              <div class="text-base sm:text-lg font-extrabold text-amber-300">Field-Led</div>
+              <div class="text-[11px] text-white/75 mt-0.5">Research &amp; community care</div>
             </div>
           </div>
         </div>
 
         <div class="lg:col-span-5">
-          <div class="rounded-3xl overflow-hidden shadow-xl border border-border bg-white p-3">
-            <img src="./Ease Africa_files/activity-hero-community-work.jpg" alt="EASE AFRICA Community Health Team in the Field" class="w-full h-auto rounded-2xl object-cover">
-            <div class="p-4 text-center">
-              <span class="text-xs font-semibold text-slate-700">Community Health Extension & Rapid Point-of-Care Diagnostics</span>
+          <div class="home-hero-card">
+            <img src="./Ease Africa_files/activity-hero-community-work.jpg" alt="EASE AFRICA Community Health Team in the Field" class="w-full h-56 sm:h-64 rounded-xl object-cover">
+            <div class="pt-3 px-2 pb-1 flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-semibold text-amber-100">Community Health &amp; Point-of-Care AI</span>
+              <a href="ai-solutions.html#hepai-sandbox" class="text-[11px] font-bold text-amber-300 hover:underline">Try Live Triage Demo →</a>
             </div>
           </div>
         </div>
@@ -125,7 +196,7 @@
         <!-- Pillar 1 -->
         <div class="pillar-card">
           <div>
-            <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center font-bold text-2xl mb-6">🤖</div>
+            <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center font-bold text-lg mb-6" aria-hidden="true">AI</div>
             <h3 class="text-xl font-bold text-[#0f4044] mb-3">Sovereign Health AI</h3>
             <p class="text-sm text-slate-600 leading-relaxed mb-6">
               Clinical decision algorithms (HEPAI), predictive medication adherence bridges (SmartCare Adhere-ET), and conversational voice/chatbots in Anywaa, Nuer, Amharic, and Afaan Oromoo.
@@ -140,7 +211,7 @@
         <!-- Pillar 2 -->
         <div class="pillar-card">
           <div>
-            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-2xl mb-6">💼</div>
+            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-lg mb-6" aria-hidden="true">CS</div>
             <h3 class="text-xl font-bold text-[#0f4044] mb-3">Consultancy Firm</h3>
             <p class="text-sm text-slate-600 leading-relaxed mb-6">
               Legally chartered under ACSO Proclamation 1113/2019 to deliver commercial advisory in digital health architecture, biostatistics modeling, M&E evaluations, and workforce training.
@@ -155,7 +226,7 @@
         <!-- Pillar 3 -->
         <div class="pillar-card">
           <div>
-            <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-2xl mb-6">🏥</div>
+            <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-lg mb-6" aria-hidden="true">PH</div>
             <h3 class="text-xl font-bold text-[#0f4044] mb-3">Community & Clinical Lab</h3>
             <p class="text-sm text-slate-600 leading-relaxed mb-6">
               Empirical hospital clinical research, viral hepatitis biomarker staging, frontline oral HIV self-testing, and peer-led retention programs reaching underserved populations.
@@ -190,7 +261,7 @@
         <div class="lg:col-span-7 grid sm:grid-cols-2 gap-6">
           <!-- CEO -->
           <div class="bg-white p-5 rounded-2xl border border-border shadow-sm flex items-center gap-4">
-            <img src="./Ease Africa_files/exec-dr-hailegiorgis-yirgu-ceo.jpg" alt="Dr Hailegiorgis Yirgu" class="w-20 h-20 rounded-xl object-cover shrink-0">
+            <img loading="lazy" src="./Ease Africa_files/exec-dr-hailegiorgis-yirgu-ceo.jpg" alt="Dr Hailegiorgis Yirgu" class="w-20 h-20 rounded-xl object-cover shrink-0">
             <div>
               <span class="text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200">Chief Executive Officer</span>
               <h4 class="font-bold text-base text-[#0f4044] mt-1">Dr. Hailegiorgis Yirgu</h4>
@@ -200,7 +271,7 @@
 
           <!-- AI Director -->
           <div class="bg-white p-5 rounded-2xl border border-border shadow-sm flex items-center gap-4">
-            <img src="./Ease Africa_files/exec-dr-matyas-demesew-ai-director.jpg" alt="Dr Matyas Demesew" class="w-20 h-20 rounded-xl object-cover shrink-0">
+            <img loading="lazy" src="./Ease Africa_files/exec-dr-matyas-demesew-ai-director.jpg" alt="Dr Matyas Demesew" class="w-20 h-20 rounded-xl object-cover shrink-0">
             <div>
               <span class="text-[10px] font-bold uppercase tracking-wider text-sky-800 bg-sky-50 px-2 py-0.5 rounded-full border border-sky-200">Director of AI for Health</span>
               <h4 class="font-bold text-base text-[#0f4044] mt-1">Dr. Matyas Demesew</h4>
@@ -212,22 +283,50 @@
     </div>
   </section>
 
-  <!-- Innovation Lab & Clinical Research Highlight -->
-  <section class="py-16 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-2 gap-12 items-center">
-        <div class="rounded-2xl overflow-hidden shadow-lg border border-border">
-          <img src="./Ease Africa_files/activity-clinical-research-ai-lab.jpg" alt="Ethiopia AI Health Innovation Lab" class="w-full h-auto object-cover">
+  <!-- Innovation Lab & Clinical Research Spotlight (Inspired by SRHIN ALPHA Centre) -->
+  <section id="innovation-lab" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="grid lg:grid-cols-12 gap-8 items-center interactive-panel">
+        <div class="lg:col-span-5 rounded-2xl overflow-hidden shadow-md border border-border">
+          <img loading="lazy" src="./Ease Africa_files/activity-clinical-research-ai-lab.jpg" alt="Ethiopia AI Health Innovation Lab" class="w-full h-56 object-cover">
         </div>
-        <div>
-          <span class="text-xs font-bold text-[#0f4044] uppercase tracking-widest block mb-2">Translational Research</span>
-          <h2 class="text-3xl font-extrabold text-[#0f4044] tracking-tight mb-4">Ethiopia AI Health Innovation Lab</h2>
-          <p class="text-sm text-slate-600 leading-relaxed mb-4">
-            Our state-of-the-art Clinical Research Center conducts empirical hospital studies to validate predictive algorithms against gold-standard laboratory markers. From viral hepatitis triage to cardiovascular risk modeling in chronic HIV cohorts, our work translates directly into national health guidelines.
+        <div class="lg:col-span-7 space-y-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200">Ethiopia AI Health Innovation Lab</span>
+            <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">3 AI CDSS Under Review</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f4044] tracking-tight">Translational AI Research &amp; Clinical Validation</h2>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Validating <strong>HEPAI</strong>, <strong>HIV MACE-CDSS</strong>, <strong>HIV High-VL CDSS</strong>, and <strong>ECG-EASEAFRICA (84% AUC)</strong> alongside 12 scholarly outputs in partnership with <strong>MoH</strong>, <strong>AHRI</strong>, <strong>Ethiopian AI Institute</strong>, <strong>Africa CDC</strong>, <strong>Addis Ababa University</strong>, <strong>Haramaya University</strong>, <strong>AACAHB</strong>, <strong>Afar RHB</strong>, <strong>Gambella RHB</strong>, <strong>Dire Dawa HB</strong>, and <strong>RRS</strong>.
           </p>
-          <a href="programs.html" class="inline-flex items-center gap-2 text-sm font-semibold text-[#0f4044] hover:underline">
-            <span>Explore our clinical research projects & laboratory studies →</span>
-          </a>
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <a href="#contact" data-quick-topic="Research Collaboration — Ethiopia AI Health Innovation Lab" data-target-input="subject" class="hero-btn-primary" style="padding:0.6rem 1.1rem;font-size:0.8rem;">
+              <span>Propose a Research Collaboration →</span>
+            </a>
+            <a href="programs.html#resource-hub" class="text-xs font-bold text-[#0f4044] hover:underline">Browse Resource &amp; Policy Hub →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Training Cohort & Quarterly Impact Briefings Signup -->
+      <div class="grid lg:grid-cols-12 gap-6 items-center bg-[#0b2f32] text-white rounded-2xl p-6 border border-amber-400/40 shadow-md">
+        <div class="lg:col-span-7 space-y-2">
+          <span class="inline-block text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-300 border border-amber-400/40">Open Cohort · 6,000+ Providers Reached</span>
+          <h3 class="text-xl font-bold text-white">AI for Healthcare Professionals &amp; Quarterly Briefings</h3>
+          <p class="text-xs sm:text-sm text-white/80 leading-relaxed">
+            Delivered with <strong>Addis Ababa University</strong> and <strong>Victory College of Health Science (Debre Birhan &amp; Dessie)</strong>. Subscribe for cohort openings and quarterly impact briefings.
+          </p>
+        </div>
+        <div class="lg:col-span-5">
+          <form id="newsletter-form" action="/api/newsletter" method="POST" class="space-y-2">
+            <div id="newsletter-form-status" class="hidden p-2.5 rounded-lg text-xs font-medium"></div>
+            <div class="flex flex-col sm:flex-row gap-2">
+              <input name="email" type="email" required placeholder="Enter your email address" aria-label="Email for quarterly briefings" class="flex-1 px-3.5 py-2.5 rounded-xl bg-white text-slate-900 text-xs sm:text-sm outline-none border border-amber-300/60">
+              <button id="newsletter-submit-btn" type="submit" class="px-4 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-[#0b2f32] font-bold text-xs sm:text-sm transition-all cursor-pointer shrink-0">
+                Subscribe →
+              </button>
+            </div>
+          </form>
         </div>
       </div>
     </div>
@@ -246,24 +345,27 @@
 
           <div class="space-y-4 text-sm">
             <div class="flex items-start gap-3">
-              <div class="w-8 h-8 rounded-lg bg-emerald-100 text-[#0f4044] flex items-center justify-center shrink-0 font-bold">📍</div>
+              <div class="w-8 h-8 rounded-lg bg-emerald-100 text-[#0f4044] flex items-center justify-center shrink-0 font-bold text-xs" aria-hidden="true">A</div>
               <div>
                 <strong class="block text-slate-800">Headquarters:</strong>
                 <span class="text-slate-600">Bole Sub-City, Addis Ababa, Ethiopia</span>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <div class="w-8 h-8 rounded-lg bg-emerald-100 text-[#0f4044] flex items-center justify-center shrink-0 font-bold">✉️</div>
+              <div class="w-8 h-8 rounded-lg bg-emerald-100 text-[#0f4044] flex items-center justify-center shrink-0 font-bold text-xs" aria-hidden="true">E</div>
               <div>
                 <strong class="block text-slate-800">Official Email:</strong>
                 <a href="mailto:admin@easeafrica.org.et" class="text-[#0f4044] font-medium hover:underline">admin@easeafrica.org.et</a>
+                <button type="button" class="copy-chip-btn" data-copy-text="admin@easeafrica.org.et" aria-label="Copy official email">Copy</button>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <div class="w-8 h-8 rounded-lg bg-emerald-100 text-[#0f4044] flex items-center justify-center shrink-0 font-bold">📞</div>
+              <div class="w-8 h-8 rounded-lg bg-emerald-100 text-[#0f4044] flex items-center justify-center shrink-0 font-bold text-xs" aria-hidden="true">T</div>
               <div>
                 <strong class="block text-slate-800">Telephone:</strong>
-                <a href="tel:+251921319216" class="text-slate-600 hover:text-slate-900">+251-921-319-216</a> / <a href="tel:+251994444099" class="text-slate-600 hover:text-slate-900">+251-994-444-099</a>
+                <a href="tel:+251921319216" class="text-slate-600 hover:text-slate-900">+251-921-319-216</a>
+                <button type="button" class="copy-chip-btn" data-copy-text="+251921319216" aria-label="Copy primary phone number">Copy</button>
+                / <a href="tel:+251994444099" class="text-slate-600 hover:text-slate-900">+251-994-444-099</a>
               </div>
             </div>
           </div>
@@ -272,7 +374,14 @@
         <div class="lg:col-span-7">
           <div class="bg-white p-8 rounded-2xl border border-border shadow-sm">
             <h3 class="text-xl font-bold text-[#0f4044] mb-2">Send an Inquiry</h3>
-            <p class="text-xs text-slate-500 mb-6">All messages are routed securely to our executive desk and recorded in our private database.</p>
+            <p class="text-xs text-slate-500 mb-4">All messages are routed securely to our executive desk and recorded in our private database.</p>
+
+            <div class="quick-topic-bar" role="group" aria-label="Quick inquiry topics">
+              <button type="button" class="quick-topic-pill" data-quick-topic="AI Platform Demo Request (HEPAI / SmartCare)" data-target-input="subject">AI Platform Demo</button>
+              <button type="button" class="quick-topic-pill" data-quick-topic="Commercial Consultancy & Technical Advisory RFQ" data-target-input="subject">Consultancy RFQ</button>
+              <button type="button" class="quick-topic-pill" data-quick-topic="Clinical Research & Lab Collaboration" data-target-input="subject">Research Partnership</button>
+              <button type="button" class="quick-topic-pill" data-quick-topic="Community Health Program Partnership" data-target-input="subject">Community Program</button>
+            </div>
             
             <form id="contact-form" class="space-y-4" action="/api/contact" method="POST">
               <div id="contact-form-status" class="hidden p-4 rounded-xl text-sm font-medium"></div>
@@ -302,48 +411,6 @@
                 <span>→</span>
               </button>
             </form>
-            <script>
-              document.getElementById('contact-form').addEventListener('submit', async function(e) {
-                e.preventDefault();
-                const form = this;
-                const btn = document.getElementById('contact-submit-btn');
-                const status = document.getElementById('contact-form-status');
-                const origBtnHtml = btn.innerHTML;
-                
-                btn.disabled = true;
-                btn.innerHTML = '<span class="animate-pulse">Transmitting message...</span>';
-                status.className = 'hidden';
-                
-                const payload = {
-                  name: form.name.value,
-                  email: form.email.value,
-                  subject: form.subject.value,
-                  message: form.message.value
-                };
-                
-                try {
-                  const res = await fetch('/api/contact', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                    body: JSON.stringify(payload)
-                  });
-                  const data = await res.json();
-                  if (res.ok && data.success) {
-                    status.className = 'block p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200';
-                    status.innerHTML = '<strong>Success!</strong> ' + data.message;
-                    form.reset();
-                  } else {
-                    throw new Error(data.message || 'Submission failed');
-                  }
-                } catch (err) {
-                  status.className = 'block p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-800 border border-rose-200';
-                  status.innerHTML = '<strong>Unable to send:</strong> ' + err.message + '. You can reach us directly at <a href="mailto:admin@easeafrica.org.et" class="underline font-semibold">admin@easeafrica.org.et</a>.';
-                } finally {
-                  btn.disabled = false;
-                  btn.innerHTML = origBtnHtml;
-                }
-              });
-            </script>
           </div>
         </div>
       </div>
@@ -351,20 +418,21 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-[#0f4044] text-white py-12 border-t border-[#16565c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-white/70">
-      <p class="font-medium text-white mb-1">EASE AFRICA — Healthy African Families</p>
-      <p>Registered Civil Society Organization under ACSO Reg. No. 7183 • Addis Ababa, Ethiopia</p>
-      <div class="flex justify-center gap-6 mt-4">
-        <a href="about.html" class="text-white/80 hover:text-white">About & Governance</a>
-        <a href="ai-solutions.html" class="text-white/80 hover:text-white">AI Solutions</a>
-        <a href="consultancy.html" class="text-white/80 hover:text-white">Consultancy Firm</a>
-        <a href="programs.html" class="text-white/80 hover:text-white">Programs & Impact</a>
-        <a href="admin.html" class="text-white/80 hover:text-white">Management Portal</a>
-      </div>
-      <p class="mt-6">© 2026 EASE AFRICA. All Rights Reserved.</p>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <strong>EASE AFRICA — Healthy African Families</strong>
+      <p>Addis Ababa, Ethiopia · <a href="mailto:admin@easeafrica.org.et">admin@easeafrica.org.et</a></p>
+      <nav aria-label="Footer navigation">
+        <a href="about.html">About</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html">Programs &amp; Impact</a>
+        <a href="/admin">Portal login</a>
+      </nav>
+      <p>© <span data-current-year>2026</span> EASE AFRICA. All rights reserved.</p>
     </div>
   </footer>
 
+  <script src="./site-enhancements.js" defer></script>
 </body>
 </html>

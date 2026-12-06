@@ -3,10 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About & Governance | EASE AFRICA — Board & Executive Leadership</title>
+  <title>About | EASE AFRICA — Board & Executive Leadership</title>
   <meta name="description" content="Meet the Board of Directors and Executive Leadership of EASE AFRICA, an Ethiopian Civil Society Organization advancing sovereign AI for health.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About| EASE AFRICA — Board &amp; Executive Leadership">
+  <meta property="og:description" content="Meet the Board of Directors and Executive Leadership of EASE AFRICA (ACSO Reg. No. 6510).">
+  <meta property="og:image" content="./Ease Africa_files/easeafrica-logo.png">
   <link rel="icon" type="image/png" href="./Ease Africa_files/easeafrica-logo.png">
   <link rel="stylesheet" href="./Ease Africa_files/index-Lz2UWie1.css">
+  <link rel="stylesheet" href="./site-enhancements.css">
   <style>
     :root {
       --primary: #0f4044;
@@ -33,36 +38,33 @@
 <body>
 
   <!-- Navigation Bar -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA Logo" class="h-12 w-auto object-contain" onerror="this.src='./Ease Africa_files/easeafrica-logo-CYQNCWn3.jpg'">
-        <div>
-          <span class="font-extrabold text-xl tracking-tight block text-[#0f4044]">EASE AFRICA</span>
-          <span class="text-[10px] tracking-widest uppercase text-muted-foreground block font-semibold">Health AI & Public Health</span>
-        </div>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="index.html">
+        <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA">
+        <span class="site-brand-copy"><strong>EASE AFRICA</strong><small>Health AI &amp; Public Health</small></span>
       </a>
-      <nav class="hidden md:flex items-center gap-7">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link active text-[#0f4044] font-semibold">About & Governance</a>
-        <a href="ai-solutions.html" class="nav-link">AI Solutions</a>
-        <a href="consultancy.html" class="nav-link">Consultancy Firm</a>
-        <a href="programs.html" class="nav-link">Programs & Impact</a>
-        <a href="index.html#contact" class="nav-link">Contact</a>
+      <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-menu-label>Menu</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html">Programs &amp; Impact</a>
+        <a href="index.html#contact" class="site-nav-cta">Partner with us</a>
       </nav>
-      <div class="flex items-center gap-3">
-        <a href="admin.html" class="text-xs font-semibold px-4 py-2 rounded-lg border border-border text-slate-700 hover:bg-slate-50 transition-all">Portal Login</a>
-        <a href="index.html#contact" class="text-xs font-semibold px-4 py-2.5 rounded-lg bg-[#0f4044] text-white hover:bg-[#0c3336] transition-all shadow-sm">Partner With Us</a>
-      </div>
     </div>
   </header>
 
   <!-- Hero Header -->
   <section class="py-16 md:py-20 bg-gradient-to-b from-[#f8fafc] to-white border-b border-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center max-w-4xl">
-      <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold uppercase tracking-wider mb-4">ACSO Reg. No. 7183 • FDRE Proclamation No. 1113/2019</span>
+      <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-bold uppercase tracking-wider mb-4">ACSO Reg. No. 6510 • FDRE Proclamation No. 1113/2019</span>
       <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-[#0f4044] tracking-tight leading-tight mb-5">
-        Governance, Institutional Integrity & Executive Leadership
+        Governance, Institutional Integrity &amp; Executive Leadership
       </h1>
       <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto">
         EASE AFRICA is an indigenous Ethiopian Civil Society Organization committed to sovereign healthcare artificial intelligence, rigorous biostatistical research, and ethical clinical translation.
@@ -75,32 +77,49 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid md:grid-cols-3 gap-8">
         <div class="p-8 rounded-2xl bg-[#f8fafc] border border-border">
-          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-[#0f4044] flex items-center justify-center font-bold text-xl mb-4">🎯</div>
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-[#0f4044] flex items-center justify-center font-bold text-lg mb-4" aria-hidden="true">M</div>
           <h3 class="text-lg font-bold text-[#0f4044] mb-2">Our Mission</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
             To pioneer homegrown, evidence-driven healthcare artificial intelligence and epidemiological solutions that eliminate clinical service bottlenecks, empower community healthcare workers, and improve African health outcomes.
           </p>
         </div>
         <div class="p-8 rounded-2xl bg-[#f8fafc] border border-border">
-          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-xl mb-4">🔭</div>
+          <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-lg mb-4" aria-hidden="true">V</div>
           <h3 class="text-lg font-bold text-[#0f4044] mb-2">Our Vision</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
             Healthy African families served by resilient, technologically sovereign primary healthcare systems where advanced data science and clinical AI serve the most vulnerable populations without foreign dependency.
           </p>
         </div>
         <div class="p-8 rounded-2xl bg-[#f8fafc] border border-border">
-          <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center font-bold text-xl mb-4">⚖️</div>
-          <h3 class="text-lg font-bold text-[#0f4044] mb-2">Statutory Legal Status</h3>
+          <div class="w-12 h-12 rounded-xl bg-emerald-100 text-[#0f4044] flex items-center justify-center font-bold text-lg mb-4" aria-hidden="true">L</div>
+          <h3 class="text-lg font-bold text-[#0f4044] mb-2">Objectives &amp; Mandate</h3>
           <p class="text-sm text-slate-600 leading-relaxed">
-            Officially registered with the Authority for Civil Society Organizations (ACSO) under Registry No. 7183. Legally mandated under Article 63(1)(b) of Proclamation 1113/2019 to operate a commercial consultancy firm to ensure long-term financial self-reliance.
+          With objective of strengthening health programs through digitalization and health AI across prevention, treatment, and care, advances health education and training, conducts clinical and public health research, and carries out related health and educational initiatives.
           </p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Interactive Leadership Filter & Search -->
+  <section class="py-8 bg-white border-t border-border" aria-label="Filter leadership profiles">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="leadership-toolbar" class="leadership-toolbar">
+        <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by governance group">
+          <button type="button" class="program-filter" data-leader-filter="all" aria-pressed="true">All Leadership</button>
+          <button type="button" class="program-filter" data-leader-filter="board" aria-pressed="false">Board of Directors</button>
+          <button type="button" class="program-filter" data-leader-filter="executive" aria-pressed="false">Executive Team</button>
+        </div>
+        <div class="flex items-center gap-3 w-full sm:w-auto">
+          <input id="leadership-search" type="search" class="leadership-search w-full sm:w-auto" placeholder="Search name or specialty..." aria-label="Search leadership profiles">
+        </div>
+      </div>
+      <p id="leadership-status" class="text-xs text-slate-500 -mt-4 mb-2" aria-live="polite">Click any profile card to view full role details.</p>
+    </div>
+  </section>
+
   <!-- Board of Directors Section -->
-  <section class="py-16 bg-[#f8fafc] border-y border-border">
+  <section id="board-section" class="py-16 bg-[#f8fafc] border-y border-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
         <span class="text-xs font-bold text-[#0f4044] uppercase tracking-widest block mb-2">Fiduciary Stewardship</span>
@@ -113,9 +132,9 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         
         <!-- Board Chair -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="board">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/board-dr-tilahun-worku-chair.jpg" alt="Dr Tilahun Worku">
+            <img loading="lazy" src="./Ease Africa_files/board-dr-tilahun-worku-chair.jpg" alt="Dr Tilahun Worku">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-emerald-50 text-emerald-800 border border-emerald-200 mb-2">Board Chair</span>
@@ -125,9 +144,9 @@
         </div>
 
         <!-- Vice Chair -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="board">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/board-eng-haymanot-melese-vicechair.jpg" alt="Eng. Haymanot Melese">
+            <img loading="lazy" src="./Ease Africa_files/board-eng-haymanot-melese-vicechair.jpg" alt="Eng. Haymanot Melese">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-emerald-50 text-emerald-800 border border-emerald-200 mb-2">Vice Chair</span>
@@ -137,9 +156,9 @@
         </div>
 
         <!-- Secretary -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="board">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/board-dr-rahel-nega-secretary.jpg" alt="Dr Rahel Nega">
+            <img loading="lazy" src="./Ease Africa_files/board-dr-rahel-nega-secretary.jpg" alt="Dr Rahel Nega">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-emerald-50 text-emerald-800 border border-emerald-200 mb-2">Board Secretary</span>
@@ -149,9 +168,9 @@
         </div>
 
         <!-- Member 1 -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="board">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/board-bemenet-birhanu.jpg" alt="Miss Bemenet Birhanu">
+            <img loading="lazy" src="./Ease Africa_files/board-bemenet-birhanu.jpg" alt="Miss Bemenet Birhanu">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-slate-100 text-slate-700 border border-slate-200 mb-2">Board Member</span>
@@ -161,9 +180,9 @@
         </div>
 
         <!-- Member 2 -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="board">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/board-abeba-taye.jpg" alt="Miss Abeba Taye">
+            <img loading="lazy" src="./Ease Africa_files/board-abeba-taye.jpg" alt="Miss Abeba Taye">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-slate-100 text-slate-700 border border-slate-200 mb-2">Board Member</span>
@@ -173,9 +192,9 @@
         </div>
 
         <!-- Member 3 -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="board">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/board-tariku-abera.jpg" alt="Mr Tariku Abera">
+            <img loading="lazy" src="./Ease Africa_files/board-tariku-abera.jpg" alt="Mr Tariku Abera">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-slate-100 text-slate-700 border border-slate-200 mb-2">Board Member</span>
@@ -185,9 +204,9 @@
         </div>
 
         <!-- Member 4 -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="board">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/board-dr-kumilachew-taye.jpg" alt="Dr Kumilachew Taye">
+            <img loading="lazy" src="./Ease Africa_files/board-dr-kumilachew-taye.jpg" alt="Dr Kumilachew Taye">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-slate-100 text-slate-700 border border-slate-200 mb-2">Board Member</span>
@@ -201,7 +220,7 @@
   </section>
 
   <!-- Executive Leadership Section -->
-  <section class="py-16 bg-white">
+  <section id="executive-section" class="py-16 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
         <span class="text-xs font-bold text-[#0f4044] uppercase tracking-widest block mb-2">Operational Management</span>
@@ -211,65 +230,65 @@
         </p>
       </div>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
         
         <!-- CEO -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="executive">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/exec-dr-hailegiorgis-yirgu-ceo.jpg" alt="Dr Hailegiorgis Yirgu">
+            <img loading="lazy" src="./Ease Africa_files/exec-dr-hailegiorgis-yirgu-ceo.jpg" alt="Dr Hailegiorgis Yirgu">
           </div>
           <div class="profile-info">
             <span class="badge-pill bg-amber-50 text-amber-800 border border-amber-200 mb-2">Chief Executive Officer</span>
             <h4 class="text-base font-bold text-[#0f4044]">Dr. Hailegiorgis Yirgu</h4>
-            <p class="text-xs text-slate-500 mt-1">Strategic Direction & Commercial Advisory Lead</p>
+            <p class="text-xs text-slate-500 mt-1">Strategic Direction &amp; Commercial Advisory Lead</p>
           </div>
         </div>
 
         <!-- AI Director -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="executive">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/exec-dr-matyas-demesew-ai-director.jpg" alt="Dr Matyas Demesew">
+            <img loading="lazy" src="./Ease Africa_files/exec-dr-matyas-demesew-ai-director.jpg" alt="Dr Matyas Demesew">
           </div>
           <div class="profile-info">
-            <span class="badge-pill bg-sky-50 text-sky-800 border border-sky-200 mb-2">Director of AI for Health</span>
+            <span class="badge-pill bg-emerald-50 text-[#0f4044] border border-emerald-200 mb-2">Director of AI for Health</span>
             <h4 class="text-base font-bold text-[#0f4044]">Dr. Matyas Demesew</h4>
-            <p class="text-xs text-slate-500 mt-1">MD, MPH, Health Data Scientist & Epidemiologist</p>
+            <p class="text-xs text-slate-500 mt-1">MD, MPH, Health Data Scientist &amp; Epidemiologist</p>
           </div>
         </div>
 
         <!-- Dr Bethlehem -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="executive">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/exec-dr-bethelehem-tsega.jpg" alt="Dr Bethelehem Tsega">
+            <img loading="lazy" src="./Ease Africa_files/exec-dr-bethelehem-tsega.jpg" alt="Dr Bethelehem Tsega">
           </div>
           <div class="profile-info">
-            <span class="badge-pill bg-slate-100 text-slate-700 border border-slate-200 mb-2">Executive Member</span>
+            <span class="badge-pill bg-emerald-50 text-[#0f4044] border border-emerald-200 mb-2">Executive Member</span>
             <h4 class="text-base font-bold text-[#0f4044]">Dr. Bethelehem Tsega</h4>
-            <p class="text-xs text-slate-500 mt-1">Clinical Quality Assurance & Programs</p>
+            <p class="text-xs text-slate-500 mt-1">Clinical Quality Assurance &amp; Programs</p>
           </div>
         </div>
 
         <!-- Grants Head -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="executive">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/exec-dr-mulugeta-g-mariam-grants.jpg" alt="Dr Mulugeta G/Mariam">
+            <img loading="lazy" src="./Ease Africa_files/exec-dr-mulugeta-g-mariam-grants.jpg" alt="Dr Mulugeta G/Mariam">
           </div>
           <div class="profile-info">
-            <span class="badge-pill bg-slate-100 text-slate-700 border border-slate-200 mb-2">Grant & Partnership</span>
+            <span class="badge-pill bg-amber-50 text-amber-800 border border-amber-200 mb-2">Grant &amp; Partnership</span>
             <h4 class="text-base font-bold text-[#0f4044]">Dr. Mulugeta G/Mariam</h4>
-            <p class="text-xs text-slate-500 mt-1">International Grants & Consortium Relations</p>
+            <p class="text-xs text-slate-500 mt-1">International Grants &amp; Consortium Relations</p>
           </div>
         </div>
 
         <!-- M&E Head -->
-        <div class="profile-card">
+        <div class="profile-card" data-leader-group="executive">
           <div class="profile-img-wrap">
-            <img src="./Ease Africa_files/exec-niguse-wordofa-me-head.jpg" alt="Niguse Wordofa">
+            <img loading="lazy" src="./Ease Africa_files/exec-niguse-wordofa-me-head.jpg" alt="Niguse Wordofa">
           </div>
           <div class="profile-info">
-            <span class="badge-pill bg-slate-100 text-slate-700 border border-slate-200 mb-2">M & E Head</span>
+            <span class="badge-pill bg-emerald-50 text-[#0f4044] border border-emerald-200 mb-2">M &amp; E Head</span>
             <h4 class="text-base font-bold text-[#0f4044]">Niguse Wordofa</h4>
-            <p class="text-xs text-slate-500 mt-1">Monitoring, Evaluation & Data Verification</p>
+            <p class="text-xs text-slate-500 mt-1">Monitoring, Evaluation &amp; Data Verification</p>
           </div>
         </div>
 
@@ -294,20 +313,28 @@
           </ul>
         </div>
         <div class="rounded-2xl overflow-hidden shadow-lg border border-border">
-          <img src="./Ease Africa_files/activity-stakeholder-discussion.jpg" alt="Stakeholder Discussion Round Table" class="w-full h-auto object-cover">
+          <img loading="lazy" src="./Ease Africa_files/activity-stakeholder-discussion.jpg" alt="Stakeholder Discussion Round Table" class="w-full h-56 object-cover">
         </div>
       </div>
     </div>
   </section>
 
   <!-- Footer -->
-  <footer class="bg-[#0f4044] text-white py-12 border-t border-[#16565c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-white/70">
-      <p class="font-medium text-white mb-1">EASE AFRICA — Healthy African Families</p>
-      <p>Registered Civil Society Organization under ACSO Reg. No. 7183 • Addis Ababa, Ethiopia</p>
-      <p class="mt-4">© 2026 EASE AFRICA. All Rights Reserved.</p>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <strong>EASE AFRICA — Healthy African Families</strong>
+      <p>Addis Ababa, Ethiopia · <a href="mailto:admin@easeafrica.org.et">admin@easeafrica.org.et</a></p>
+      <nav aria-label="Footer navigation">
+        <a href="about.html">About</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html">Programs &amp; Impact</a>
+        <a href="/admin">Portal login</a>
+      </nav>
+      <p>© <span data-current-year>2026</span> EASE AFRICA. All rights reserved.</p>
     </div>
   </footer>
 
+  <script src="./site-enhancements.js" defer></script>
 </body>
 </html>

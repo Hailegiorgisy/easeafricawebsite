@@ -2,14 +2,19 @@
 <html lang="en">
 <head>
   <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AI & Digital Health Solutions | EASE AFRICA — Sovereign Health Innovation</title>
   <meta name="description" content="Homegrown, sovereign artificial intelligence for healthcare: HEPAI Hepatitis decision-support, SmartCare Adhere-ET predictive default prevention, and multilingual health NLP bots in 4 Ethiopian languages.">
-  <link rel="icon" type="image/png" href="./Ease Africa_files/easeafrica-logo-CYQNCWn3.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI &amp; Digital Health Solutions | EASE AFRICA">
+  <meta property="og:description" content="Sovereign clinical AI platforms (HEPAI, SmartCare Adhere-ET) and multilingual health bots in 4 Ethiopian languages.">
+  <meta property="og:image" content="./Ease Africa_files/activity-clinical-research-ai-lab.jpg">
+  <link rel="icon" type="image/png" href="./Ease Africa_files/easeafrica-logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com/">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
   <link href="./Ease Africa_files/css2" rel="stylesheet">
   <link rel="stylesheet" crossorigin="" href="./Ease Africa_files/index-Lz2UWie1.css">
+  <link rel="stylesheet" href="./site-enhancements.css">
   <style>
     .hero-overlay {
       background: linear-gradient(135deg, rgba(16, 42, 49, 0.95) 0%, rgba(16, 42, 49, 0.85) 60%, rgba(16, 42, 49, 0.7) 100%);
@@ -40,61 +45,180 @@
 </head>
 <body class="bg-background text-foreground font-sans antialiased selection:bg-primary/20 selection:text-primary">
   <div id="root">
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="index.html">
+          <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA">
+          <span class="site-brand-copy"><strong>EASE AFRICA</strong><small>Health AI &amp; Public Health</small></span>
+        </a>
+        <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span data-menu-label>Menu</span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About &amp; Governance</a>
+          <a href="ai-solutions.html" aria-current="page">AI Solutions</a>
+          <a href="consultancy.html">Consultancy</a>
+          <a href="programs.html">Programs &amp; Impact</a>
+          <a href="#demo" class="site-nav-cta">Request a demo</a>
+        </nav>
+      </div>
+    </header>
     <main class="w-full min-h-screen bg-background text-foreground font-sans">
-      
-      <!-- Top Sticky Navigation -->
-      <nav class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out bg-white/95 backdrop-blur-md py-4 shadow-sm border-b border-border/40">
-        <div class="container mx-auto px-4 md:px-6">
-          <div class="flex items-center justify-between">
-            <a href="index.html" class="flex items-center gap-3 z-50 group">
-              <div class="h-10 md:h-12 flex items-center justify-center overflow-hidden rounded-lg">
-                <img alt="EASE AFRICA Logo" class="h-full object-contain" src="./Ease Africa_files/easeafrica-logo-CYQNCWn3.jpg">
-              </div>
-              <div class="flex flex-col">
-                <span class="font-heading font-extrabold text-lg md:text-xl tracking-tight text-foreground group-hover:text-primary transition-colors">EASE AFRICA</span>
-                <span class="text-[10px] md:text-xs font-medium text-foreground/60 -mt-1 tracking-wider uppercase">ኢዝ አፍሪካ • AI Division</span>
-              </div>
-            </a>
-
-            <!-- Desktop Nav -->
-            <div class="hidden lg:flex items-center gap-6">
-              <div class="flex gap-5 xl:gap-6 items-center text-sm font-medium">
-                <a href="index.html" class="text-foreground/80 hover:text-primary transition-colors">Home</a>
-                <a href="#hepai" class="text-foreground/80 hover:text-primary transition-colors">HEPAI</a>
-                <a href="#smartcare" class="text-foreground/80 hover:text-primary transition-colors">SmartCare Adhere-ET</a>
-                <a href="#nlp" class="text-foreground/80 hover:text-primary transition-colors">Local Language NLP</a>
-                <a href="#sovereignty" class="text-foreground/80 hover:text-primary transition-colors">Data Sovereignty</a>
-                <a href="consultancy.html" class="text-foreground/80 hover:text-primary transition-colors">Consultancy Arm</a>
-              </div>
-              <a href="#demo" class="bg-primary hover:bg-primary/90 text-white text-xs font-semibold uppercase tracking-wider px-5 py-2.5 rounded-full transition-all shadow-sm hover:shadow-md">
-                Request Platform Demo
-              </a>
+      <!-- AI & Digital Health Solutions Directory (Start of Page, 2x5 Colorful Grid) -->
+      <section id="ai-directory" class="bg-[#f8fafc] border-b border-border">
+        <div class="container mx-auto px-4 md:px-6 max-w-6xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-amber-700 block mb-1">Public Solutions Registry</span>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f4044] tracking-tight">AI CDSS &amp; Digital Health Directory</h2>
+              <p class="text-xs sm:text-sm text-slate-600 mt-1">Filter our AI clinical decision support systems, diagnostic pipelines, and field-deployed digital tools.</p>
             </div>
+            <div class="flex flex-wrap gap-2" role="group" aria-label="Filter AI solutions directory">
+              <button type="button" class="program-filter" data-dir-filter="all" aria-pressed="true">All (10)</button>
+              <button type="button" class="program-filter" data-dir-filter="cdss" aria-pressed="false">AI CDSS (Under Review)</button>
+              <button type="button" class="program-filter" data-dir-filter="diagnostics" aria-pressed="false">ECG &amp; Diagnostics</button>
+              <button type="button" class="program-filter" data-dir-filter="digital" aria-pressed="false">Field &amp; Workforce Tools</button>
+            </div>
+          </div>
 
-            <!-- Mobile Menu Toggle Button -->
-            <button id="mobileMenuBtn" aria-label="Toggle navigation menu" class="lg:hidden z-50 p-2 text-foreground focus:outline-none focus:ring-2 focus:ring-primary rounded-lg">
-              <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg>
-              <svg id="closeIcon" xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x hidden"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
-            </button>
+          <div class="dir-grid-2x5 grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <article class="pillar-card p-4" data-dir-cat="cdss">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">CDSS · Under Review</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">HEPAI (Hepatitis)</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Hub-and-spoke viral hepatitis staging &amp; lab integration. Piloted in <strong>South West &amp; Afar</strong>.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Web / Mobile</div>
+                  <div><strong>Domain:</strong> Hepatology</div>
+                </div>
+              </div>
+              <a href="#hepai" class="text-xs font-bold text-[#0f4044] hover:underline mt-2.5 inline-block">Explore HEPAI →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="cdss">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">CDSS · Under Review</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">HIV MACE-CDSS</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Early identification and management of Major Adverse Cardiovascular Events among PLHIV.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Clinical Decision</div>
+                  <div><strong>Domain:</strong> HIV / Cardiology</div>
+                </div>
+              </div>
+              <a href="#demo" class="text-xs font-bold text-[#d97706] hover:underline mt-2.5 inline-block">Request Demo →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="cdss">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">CDSS · Under Review</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">HIV High-VL CDSS</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Personalized interventions and escalation for HIV-positive patients with high viral load.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Clinical Decision</div>
+                  <div><strong>Domain:</strong> HIV Care</div>
+                </div>
+              </div>
+              <a href="#demo" class="text-xs font-bold text-[#d97706] hover:underline mt-2.5 inline-block">Request Demo →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="diagnostics">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">AI ECG · 84% AUC</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">ECG-EASEAFRICA</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">12-lead ECG image-to-2D voltage converter predicting Aortic Stenosis probability (0–100%).</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Image-to-Signal</div>
+                  <div><strong>Domain:</strong> Cardiology</div>
+                </div>
+              </div>
+              <a href="#demo" class="text-xs font-bold text-[#0f4044] hover:underline mt-2.5 inline-block">Request Demo →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="digital">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Afar &amp; AA (AACAHB)</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">SmartCare &amp; TB-Guard</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Offline OCR paper-register digitization, ML default prediction, and local-language IVR/SMS.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Offline OCR + IVR</div>
+                  <div><strong>Domain:</strong> TB / Chronic Care</div>
+                </div>
+              </div>
+              <a href="#smartcare" class="text-xs font-bold text-[#0f4044] hover:underline mt-2.5 inline-block">View Platform →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="digital">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Mental Health Bot</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">HYPIENG</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Substance use disorder and mental health information, screening, and confidential guidance bot.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Conversational AI</div>
+                  <div><strong>Domain:</strong> Mental Health</div>
+                </div>
+              </div>
+              <a href="#nlp" class="text-xs font-bold text-[#0f4044] hover:underline mt-2.5 inline-block">Preview NLP →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="digital">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">Health Workforce AI</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">Ease-CareerOps</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">AI job-search command center for African healthcare workers: evaluates offers &amp; generates tailored PDFs.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> AI Pipeline / PDF</div>
+                  <div><strong>Domain:</strong> Workforce</div>
+                </div>
+              </div>
+              <a href="#demo" class="text-xs font-bold text-[#d97706] hover:underline mt-2.5 inline-block">Request Access →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="digital">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">One Health · 8 Towns</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">One Health AMR Tool</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Antimicrobial Resistance (AMR) early-warning digital tool paired with private-sector stewardship.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Surveillance</div>
+                  <div><strong>Domain:</strong> One Health / AMR</div>
+                </div>
+              </div>
+              <a href="programs.html#regional-footprint" class="text-xs font-bold text-[#0f4044] hover:underline mt-2.5 inline-block">See 8 Towns →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="digital">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Digital Pilot</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">AGYW Digital CSE</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Out-of-school AGYW risk-reduction digitalized Comprehensive Sexuality Education (CSE) pilot.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Mobile / Offline</div>
+                  <div><strong>Domain:</strong> Adolescent Health</div>
+                </div>
+              </div>
+              <a href="programs.html" class="text-xs font-bold text-[#0f4044] hover:underline mt-2.5 inline-block">See Evaluation →</a>
+            </article>
+
+            <article class="pillar-card p-4" data-dir-cat="digital">
+              <div>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Field Monitoring</span>
+                <h3 class="font-bold text-sm text-[#0f4044] mb-1">PWIDs Monitoring Tool</h3>
+                <p class="text-[11px] text-slate-600 leading-relaxed mb-2">Custom privacy-preserving digital monitoring and field-mapping tools for Key Population (PWIDs) programs.</p>
+                <div class="text-[10px] text-slate-500 space-y-0.5">
+                  <div><strong>Mode:</strong> Field App</div>
+                  <div><strong>Domain:</strong> Key Populations</div>
+                </div>
+              </div>
+              <a href="programs.html" class="text-xs font-bold text-[#0f4044] hover:underline mt-2.5 inline-block">See Mapping →</a>
+            </article>
           </div>
         </div>
-
-        <!-- Mobile Menu Dropdown -->
-        <div id="mobileMenu" class="fixed inset-0 bg-background/98 backdrop-blur-2xl z-40 flex flex-col items-center justify-center transition-all duration-300 lg:hidden opacity-0 invisible pointer-events-none">
-          <div class="flex flex-col items-center gap-5 text-lg font-medium">
-            <a href="index.html" class="nav-mobile-link text-foreground hover:text-primary">Home</a>
-            <a href="#hepai" class="nav-mobile-link text-foreground hover:text-primary">HEPAI Hepatitis Platform</a>
-            <a href="#smartcare" class="nav-mobile-link text-foreground hover:text-primary">SmartCare Adhere-ET</a>
-            <a href="#nlp" class="nav-mobile-link text-foreground hover:text-primary">Local Language Health NLP</a>
-            <a href="#sovereignty" class="nav-mobile-link text-foreground hover:text-primary">Health Data Sovereignty</a>
-            <a href="consultancy.html" class="nav-mobile-link text-foreground hover:text-primary">Technical Consultancy Arm →</a>
-            <a href="#demo" class="nav-mobile-link bg-primary text-white px-8 py-3 rounded-full mt-4">Request Demo</a>
-          </div>
-        </div>
-      </nav>
+      </section>
 
       <!-- Rich Visual Hero Section with Background Photo -->
-      <section class="relative pt-32 pb-20 md:pb-28 overflow-hidden">
+      <section class="relative pt-20 md:pt-24 pb-20 md:pb-28 overflow-hidden">
         <div class="absolute inset-0 z-0">
           <img alt="Medical research and clinical technology in Ethiopia" class="w-full h-full object-cover object-center" src="./Ease Africa_files/activity-hero-community-work.jpg">
           <div class="absolute inset-0 hero-overlay"></div>
@@ -119,22 +243,46 @@
             </h1>
 
             <p class="text-base sm:text-lg md:text-xl text-white/90 leading-relaxed mb-8">
-              Engineered and maintained entirely within Ethiopia by practicing physicians, public health data scientists, and software engineers to operate reliably in low-bandwidth, multilingual clinical environments with strict data sovereignty.
+              Developed for low-bandwidth, multilingual clinical environments, with local expertise and health-data sovereignty in mind.
             </p>
 
             <div class="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-2">
               <div class="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-white">
-                <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">100% Homegrown</div>
-                <p class="text-xs text-white/75">Data hosted in Ethiopia under national standards</p>
+                <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">Local context</div>
+                <p class="text-xs text-white/75">Designed around Ethiopian health needs</p>
               </div>
               <div class="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-white">
                 <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">4 Local Languages</div>
                 <p class="text-xs text-white/75">Anywaa, Nuer, Amharic &amp; Afaan Oromoo</p>
               </div>
               <div class="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-white col-span-2 sm:col-span-1">
-                <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">Zero Vendor Fees</div>
-                <p class="text-xs text-white/75">Eliminates foreign recurring licensing costs</p>
+                <div class="text-xl md:text-2xl font-bold font-heading text-primary-foreground mb-0.5">Low bandwidth</div>
+                <p class="text-xs text-white/75">Built for resource-constrained settings</p>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Responsible Sovereign AI Principles Strip (Inspired by HealthAI) -->
+      <section class="py-5 bg-[#0b2f32] text-white border-b-2 border-amber-500" aria-label="Responsible Sovereign AI Principles">
+        <div class="container mx-auto px-4 md:px-6 max-w-6xl">
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <div class="p-3.5 rounded-xl bg-white/10 border border-amber-300/30">
+              <div class="text-xs font-bold text-amber-300 uppercase tracking-wide">01 · Data Sovereignty</div>
+              <p class="text-[11px] text-white/85 mt-1">Ethiopian clinical data stays within national governance and facility control.</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/10 border border-amber-300/30">
+              <div class="text-xs font-bold text-amber-300 uppercase tracking-wide">02 · Clinician-in-the-Loop</div>
+              <p class="text-[11px] text-white/85 mt-1">AI decision support augments—never replaces—qualified clinical judgment.</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/10 border border-amber-300/30">
+              <div class="text-xs font-bold text-amber-300 uppercase tracking-wide">03 · Language Equity</div>
+              <p class="text-[11px] text-white/85 mt-1">Localized in Amharic, Afaan Oromoo, Anywaa, and Nuer for equitable access.</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white/10 border border-amber-300/30">
+              <div class="text-xs font-bold text-amber-300 uppercase tracking-wide">04 · No-Smartphone Inclusion</div>
+              <p class="text-[11px] text-white/85 mt-1">Offline OCR and Ethio Telecom IVR/SMS reach patients without internet.</p>
             </div>
           </div>
         </div>
@@ -211,6 +359,73 @@
 
           </div>
 
+          <!-- Interactive HEPAI Triage Sandbox -->
+          <div id="hepai-sandbox" class="interactive-panel max-w-6xl mx-auto mt-12">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-6 border-b border-border">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-primary">Interactive Clinical Preview</span>
+                <h3 class="text-xl font-bold font-heading text-foreground mt-0.5">HEPAI Biomarker &amp; Fibrosis Triage Calculator</h3>
+                <p class="text-xs text-foreground/70 mt-1">Adjust patient biomarkers or select a preset to see how HEPAI computes APRI and FIB-4 staging scores in real time.</p>
+              </div>
+              <div class="flex flex-wrap gap-2" role="group" aria-label="Clinical case presets">
+                <button type="button" class="quick-topic-pill" data-hepai-preset="28,26,24,240">Low Risk</button>
+                <button type="button" class="quick-topic-pill" data-hepai-preset="44,48,42,145">Indeterminate</button>
+                <button type="button" class="quick-topic-pill" data-hepai-preset="56,96,64,95">High Risk / Priority</button>
+              </div>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5">
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <label for="sandbox-age">Patient Age</label>
+                    <span id="sandbox-age-val" class="text-primary font-bold">38 yrs</span>
+                  </div>
+                  <input id="sandbox-age" type="range" min="18" max="80" value="38" class="sandbox-slider">
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <label for="sandbox-ast">AST (SGOT)</label>
+                    <span id="sandbox-ast-val" class="text-primary font-bold">34 U/L</span>
+                  </div>
+                  <input id="sandbox-ast" type="range" min="10" max="200" value="34" class="sandbox-slider">
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <label for="sandbox-alt">ALT (SGPT)</label>
+                    <span id="sandbox-alt-val" class="text-primary font-bold">30 U/L</span>
+                  </div>
+                  <input id="sandbox-alt" type="range" min="10" max="200" value="30" class="sandbox-slider">
+                </div>
+                <div>
+                  <div class="flex justify-between text-xs font-semibold mb-1.5">
+                    <label for="sandbox-plt">Platelets</label>
+                    <span id="sandbox-plt-val" class="text-primary font-bold">210 ×10⁹/L</span>
+                  </div>
+                  <input id="sandbox-plt" type="range" min="40" max="400" value="210" class="sandbox-slider">
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 bg-white rounded-2xl border border-border p-5 space-y-3 shadow-sm">
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="p-3 rounded-xl bg-muted/40 border border-border text-center">
+                    <div class="text-[11px] font-semibold uppercase tracking-wider text-foreground/60">APRI Score</div>
+                    <div id="sandbox-apri" class="text-2xl font-extrabold text-primary mt-0.5">0.40</div>
+                  </div>
+                  <div class="p-3 rounded-xl bg-muted/40 border border-border text-center">
+                    <div class="text-[11px] font-semibold uppercase tracking-wider text-foreground/60">FIB-4 Score</div>
+                    <div id="sandbox-fib4" class="text-2xl font-extrabold text-primary mt-0.5">1.12</div>
+                  </div>
+                </div>
+                <div>
+                  <span id="sandbox-risk-badge" class="risk-badge risk-badge--low">Low Fibrosis Risk</span>
+                </div>
+                <p id="sandbox-guidance" class="text-xs text-foreground/75 leading-relaxed"></p>
+                <p class="text-[11px] text-foreground/50 italic">Illustrative educational simulation (AST ULN = 40 U/L). Clinical decisions require qualified provider review.</p>
+              </div>
+            </div>
+          </div>
+
         </div>
       </section>
 
@@ -253,7 +468,7 @@
               <div class="space-y-4 pt-2">
                 <div class="p-5 rounded-2xl bg-white border border-border shadow-sm">
                   <h4 class="font-heading font-bold text-sm text-foreground mb-1 flex items-center gap-2">
-                    <span class="text-secondary font-bold">✦</span> Predictive Default Risk Stratification
+                    <span class="text-secondary font-bold">01</span> Predictive Default Risk Stratification
                   </h4>
                   <p class="text-xs text-foreground/70 leading-relaxed">
                     Continuously calculates risk trajectories using Medication Possession Ratio (MPR), pharmacy refill consistency, and historical revisit intervals to trigger proactive provider outreach.
@@ -262,7 +477,7 @@
 
                 <div class="p-5 rounded-2xl bg-white border border-border shadow-sm">
                   <h4 class="font-heading font-bold text-sm text-foreground mb-1 flex items-center gap-2">
-                    <span class="text-secondary font-bold">✦</span> Multi-Channel Domestic Carrier Telecommunications
+                    <span class="text-secondary font-bold">02</span> Multi-Channel Domestic Carrier Telecommunications
                   </h4>
                   <p class="text-xs text-foreground/70 leading-relaxed">
                     Dispatches automated voice response (IVR) phone calls in local languages, automated SMS text alerts, and low-bandwidth Telegram bot notifications to patients and family treatment supporters.
@@ -271,7 +486,7 @@
 
                 <div class="p-5 rounded-2xl bg-white border border-border shadow-sm">
                   <h4 class="font-heading font-bold text-sm text-foreground mb-1 flex items-center gap-2">
-                    <span class="text-secondary font-bold">✦</span> Mitigating Multi-Drug Resistant TB (MDR-TB)
+                    <span class="text-secondary font-bold">03</span> Mitigating Multi-Drug Resistant TB (MDR-TB)
                   </h4>
                   <p class="text-xs text-foreground/70 leading-relaxed">
                     Built specifically to intercept defaults during the vulnerable continuation phase of tuberculosis therapy, directly preventing the emergence of costly, life-threatening MDR-TB strains.
@@ -337,7 +552,7 @@
             <!-- Real Image Showcase -->
             <div class="lg:col-span-6">
               <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-border">
-                <img alt="Community health education and training in Ethiopia" class="w-full h-80 md:h-[460px] object-cover" src="./Ease Africa_files/activity-hero-capacity-building.jpg">
+                <img loading="lazy" alt="Community health education and training in Ethiopia" class="w-full h-80 md:h-[460px] object-cover" src="./Ease Africa_files/activity-sovereign-ai-clinical.jpg">
                 <div class="absolute inset-0 bg-gradient-to-t from-foreground/90 via-foreground/20 to-transparent flex flex-col justify-end p-6 md:p-8 text-white">
                   <span class="text-xs font-bold uppercase tracking-wider text-blue-400 mb-1">Field Tested</span>
                   <h4 class="text-xl font-bold font-heading mb-2">Private &amp; Offline-First Health Counseling</h4>
@@ -348,6 +563,36 @@
               </div>
             </div>
 
+          </div>
+
+          <!-- Interactive Multilingual Health Bot Previewer -->
+          <div id="nlp-preview" class="interactive-panel max-w-6xl mx-auto mt-12">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 mb-6 border-b border-border">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Interactive Language Demo</span>
+                <h3 class="text-xl font-bold font-heading text-foreground mt-0.5">Preview Local-Language Clinical Triage</h3>
+                <p id="nlp-region" class="text-xs text-foreground/70 mt-1">National Primary Care &amp; Urban/Rural Clinics</p>
+              </div>
+              <div class="flex flex-wrap gap-2" role="tablist" aria-label="Select Ethiopian language">
+                <button type="button" role="tab" aria-selected="true" class="lang-tab-btn" data-nlp-lang="amharic">Amharic</button>
+                <button type="button" role="tab" aria-selected="false" class="lang-tab-btn" data-nlp-lang="oromoo">Afaan Oromoo</button>
+                <button type="button" role="tab" aria-selected="false" class="lang-tab-btn" data-nlp-lang="anywaa">Anywaa</button>
+                <button type="button" role="tab" aria-selected="false" class="lang-tab-btn" data-nlp-lang="nuer">Nuer</button>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-5">
+              <div class="p-4 rounded-2xl bg-white border border-border shadow-sm">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Patient / Community Query</div>
+                <p id="nlp-user-msg" class="text-sm font-semibold text-foreground leading-relaxed"></p>
+                <p id="nlp-user-gloss" class="text-xs text-foreground/65 mt-2 italic"></p>
+              </div>
+              <div class="p-4 rounded-2xl bg-[#0f4044] text-white shadow-sm">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-amber-300 mb-2">EASE AFRICA Bot Response</div>
+                <p id="nlp-bot-msg" class="text-sm font-medium leading-relaxed"></p>
+                <p id="nlp-bot-gloss" class="text-xs text-white/80 mt-2 italic"></p>
+              </div>
+            </div>
           </div>
 
         </div>
@@ -376,9 +621,8 @@
               <span class="text-[10px] font-bold px-2 py-0.5 bg-emerald-100 text-emerald-800 rounded-full uppercase">Hepatitis B</span>
             </div>
             <div class="rounded-xl overflow-hidden bg-black aspect-video mb-3 border border-border">
-              <video controls poster="./Ease Africa_files/activity-clinical-research-ai-lab.jpg" class="w-full h-full object-contain">
+              <video controls playsinline preload="metadata" data-auto-poster class="w-full h-full object-contain">
                 <source src="./Ease Africa_files/HEPAI50sec.mp4" type="video/mp4">
-                <source src="./assets/HEPAI50sec.mp4" type="video/mp4">
                 Your browser does not support HTML5 video.
               </video>
             </div>
@@ -396,11 +640,16 @@
               <span class="text-[10px] font-bold px-2 py-0.5 bg-sky-100 text-sky-800 rounded-full uppercase">Adherence AI</span>
             </div>
             <div class="rounded-xl overflow-hidden bg-black aspect-video mb-3 border border-border">
-              <video controls poster="./Ease Africa_files/activity-community-outreach-fsw.jpg" class="w-full h-full object-contain">
+              <video id="tbguard-video" controls playsinline preload="metadata" data-auto-poster class="w-full h-full object-contain">
                 <source src="./Ease Africa_files/tbguard.mp4" type="video/mp4">
-                <source src="./assets/tbguard.mp4" type="video/mp4">
                 Your browser does not support HTML5 video.
               </video>
+            </div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <button type="button" id="tbguard-ivr-toggle" aria-pressed="true" class="quick-topic-pill is-active" style="font-size:0.72rem;padding:0.3rem 0.7rem;">
+                Sync Amharic IVR Audio: ON
+              </button>
+              <span class="text-[11px] text-slate-500">Plays IVR voiceover with video</span>
             </div>
             <p class="text-xs text-slate-600 leading-relaxed">
               Frontline mobile screencast: Tracking patient refill intervals, calculating medication possession ratio (MPR), and generating risk alerts for health workers.
@@ -416,10 +665,8 @@
               <span class="text-[10px] font-bold px-2 py-0.5 bg-purple-100 text-purple-800 rounded-full uppercase">Multilingual NLP</span>
             </div>
             <div class="rounded-xl overflow-hidden bg-black aspect-video mb-3 border border-border">
-              <video controls poster="./Ease Africa_files/activity-hero-capacity-building.jpg" class="w-full h-full object-contain">
-                <source src="./Ease Africa_files/local_language_health_bot.webm" type="video/webm">
-                <source src="./Ease Africa_files/local lanugage  health bot.webm" type="video/webm">
-                <source src="./assets/local_language_health_bot.webm" type="video/webm">
+              <video controls playsinline preload="metadata" data-auto-poster class="w-full h-full object-contain">
+                <source src="./Ease Africa_files/local-language-health-bot.mp4" type="video/mp4">
                 Your browser does not support HTML5 video.
               </video>
             </div>
@@ -435,7 +682,7 @@
       <div class="max-w-3xl mx-auto bg-gradient-to-r from-[#0f4044] to-[#16565c] text-white p-6 sm:p-8 rounded-2xl shadow-md">
         <div class="flex flex-col sm:flex-row items-center gap-6">
           <div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center text-2xl shrink-0">
-            📞
+            <span class="text-sm font-bold" aria-hidden="true">IVR</span>
           </div>
           <div class="flex-1 text-center sm:text-left">
             <div class="inline-block px-2.5 py-0.5 rounded-full bg-white/20 text-[11px] font-semibold tracking-wide uppercase mb-2">Telecom Voice Bridge</div>
@@ -443,9 +690,8 @@
             <p class="text-xs text-white/80 mt-1 mb-4">
               Listen to the actual pre-recorded Amharic voice reminder dispatched to chronic care patients to ensure refill appointments without requiring internet access or smartphones.
             </p>
-            <audio controls class="w-full rounded-lg outline-none">
+            <audio id="amharic-ivr-audio" controls preload="metadata" class="w-full rounded-lg outline-none">
               <source src="./Ease Africa_files/Amharic_IVR_message.mpeg" type="audio/mpeg">
-              <source src="./assets/Amharic_IVR_message.mpeg" type="audio/mpeg">
               Your browser does not support HTML5 audio.
             </audio>
           </div>
@@ -470,26 +716,26 @@
 
           <div class="grid md:grid-cols-3 gap-6 mb-12">
             <div class="bg-white p-6 rounded-2xl border border-border shadow-sm">
-              <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center font-bold text-lg mb-4">🇪🇹</div>
-              <h3 class="font-heading font-bold text-base text-foreground mb-2">100% Domestic Residency</h3>
+              <div class="w-12 h-12 rounded-xl bg-primary/10 text-primary flex items-center justify-center font-bold text-xs mb-4" aria-hidden="true">DR</div>
+              <h3 class="font-heading font-bold text-base text-foreground mb-2">Local Residency Planning</h3>
               <p class="text-xs text-foreground/70 leading-relaxed">
-                All patient databases and inference engines are hosted within Ethiopian sovereign data centers, ensuring sensitive health records never leave national borders.
+                Deployment can be planned around local hosting and applicable national data-governance requirements. Hosting arrangements should be confirmed for each implementation.
               </p>
             </div>
 
             <div class="bg-white p-6 rounded-2xl border border-border shadow-sm">
-              <div class="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center font-bold text-lg mb-4">🛡️</div>
+              <div class="w-12 h-12 rounded-xl bg-secondary/15 text-secondary flex items-center justify-center font-bold text-xs mb-4" aria-hidden="true">CE</div>
               <h3 class="font-heading font-bold text-base text-foreground mb-2">Ethical Clinical Guardrails</h3>
               <p class="text-xs text-foreground/70 leading-relaxed">
-                Engineered with strict clinical boundaries and audited by senior medical faculty to guarantee algorithmic transparency, safety, and zero clinical hallucination.
+                Designed to support transparent, guideline-informed use with appropriate clinical oversight. AI tools should complement, not replace, professional judgment.
               </p>
             </div>
 
             <div class="bg-white p-6 rounded-2xl border border-border shadow-sm">
-              <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-600 flex items-center justify-center font-bold text-lg mb-4">💰</div>
-              <h3 class="font-heading font-bold text-base text-foreground mb-2">Zero Foreign Currency Burden</h3>
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-600 flex items-center justify-center font-bold text-xs mb-4" aria-hidden="true">VI</div>
+              <h3 class="font-heading font-bold text-base text-foreground mb-2">Vendor Independence</h3>
               <p class="text-xs text-foreground/70 leading-relaxed">
-                No reliance on recurrent foreign SaaS subscriptions, dollar-denominated cloud licenses, or external vendor lock-in, protecting national health budgets.
+                Architecture choices can be assessed to reduce unnecessary dependence on recurring external services; licensing and hosting depend on the deployment.
               </p>
             </div>
           </div>
@@ -529,9 +775,14 @@
               <div class="space-y-1">
                 <label for="demo-platform" class="text-xs font-semibold text-foreground/80">Platform of Interest</label>
                 <select id="demo-platform" name="platform" class="w-full px-3.5 py-2.5 rounded-xl border border-border bg-white text-sm outline-none focus:ring-2 focus:ring-primary/20 transition-all">
-                  <option value="HEPAI Clinical Cascade (Hepatitis B)">HEPAI Clinical Cascade (Hepatitis B Staging & Linkage)</option>
-                  <option value="SmartCare Adhere-ET & TB-Guard">SmartCare Adhere-ET & TB-Guard (Predictive Retention & IVR)</option>
+                  <option value="HEPAI Clinical Cascade (Hepatitis B)">HEPAI Clinical Cascade (Hepatitis B Staging &amp; Linkage)</option>
+                  <option value="ECG-EASEAFRICA (Aortic Stenosis 12-Lead AI)">ECG-EASEAFRICA (12-Lead ECG Digitizer &amp; Aortic Stenosis Predictor)</option>
+                  <option value="HIV MACE & High-VL AI CDSS">HIV MACE &amp; High Viral Load AI CDSS (Under Review)</option>
+                  <option value="SmartCare Adhere-ET & TB-Guard">SmartCare Adhere-ET &amp; TB-Guard (Offline OCR, ML &amp; IVR)</option>
                   <option value="Conversational Health NLP (Indigenous Languages)">Conversational Health NLP (Anywaa, Nuer, Amharic, Afaan Oromoo)</option>
+                  <option value="HYPIENG (Substance Use & Mental Health Bot)">HYPIENG (Substance Use &amp; Mental Health Guidance Bot)</option>
+                  <option value="Ease-CareerOps (Healthcare Workforce AI)">Ease-CareerOps (Healthcare Job Search &amp; Tailored PDF Pipeline)</option>
+                  <option value="One Health AMR Early-Warning Tool">One Health AMR Early-Warning Digital Tool</option>
                   <option value="Health Data Sovereignty Architecture Consulting">Health Data Sovereignty Architecture Consulting</option>
                 </select>
               </div>
@@ -546,106 +797,29 @@
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
               </button>
             </form>
-            <script>
-              document.getElementById('demo-form').addEventListener('submit', async function(e) {
-                e.preventDefault();
-                const form = this;
-                const btn = document.getElementById('demo-submit-btn');
-                const status = document.getElementById('demo-form-status');
-                const origBtnHtml = btn.innerHTML;
-                
-                btn.disabled = true;
-                btn.innerHTML = '<span class="animate-pulse">Submitting request...</span>';
-                status.className = 'hidden';
-                
-                const payload = {
-                  name: form.name.value,
-                  email: form.email.value,
-                  organization: form.organization.value,
-                  platform: form.platform.value,
-                  notes: form.notes.value
-                };
-                
-                try {
-                  const res = await fetch('/api/demo-request', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                    body: JSON.stringify(payload)
-                  });
-                  const data = await res.json();
-                  if (res.ok && data.success) {
-                    status.className = 'block p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200';
-                    status.innerHTML = '<strong>Success!</strong> ' + data.message;
-                    form.reset();
-                  } else {
-                    throw new Error(data.message || 'Submission failed');
-                  }
-                } catch (err) {
-                  status.className = 'block p-4 rounded-xl text-sm font-medium bg-rose-50 text-rose-800 border border-rose-200';
-                  status.innerHTML = '<strong>Submission error:</strong> ' + err.message + '. Please email our AI desk directly at <a href="mailto:admin@easeafrica.org.et" class="underline font-semibold">admin@easeafrica.org.et</a>.';
-                } finally {
-                  btn.disabled = false;
-                  btn.innerHTML = origBtnHtml;
-                }
-              });
-            </script>
           </div>
         </div>
       </section>
 
       <!-- Footer -->
-      <footer class="bg-foreground text-white/80 py-10 border-t border-white/10 text-xs">
-        <div class="container mx-auto px-4 md:px-6 text-center space-y-3">
-          <p>© 2026 EASE AFRICA (ኢዝ አፍሪካ). All rights reserved. FDRE ACSO Registration No. 1113/2019 (Reg. #6510).</p>
-          <div class="flex flex-wrap justify-center gap-4 text-white/60">
-            <a href="index.html" class="hover:text-white">Home</a>
-            <span>•</span>
-            <a href="consultancy.html" class="hover:text-white">Consultancy Practice Page</a>
-            <span>•</span>
-            <a href="index.html#team" class="hover:text-white">Leadership &amp; Board</a>
-            <span>•</span>
-            <a href="index.html#contact" class="hover:text-white">Contact Headquarters</a>
-          </div>
-          <p class="text-white/40 text-[11px]">Direct AI Division Inquiries: <a href="mailto:matyas.demesew@easeafrica.org.et" class="text-primary hover:underline">matyas.demesew@easeafrica.org.et</a> | +251-921-319-216</p>
+      <footer class="site-footer">
+        <div class="site-footer-inner">
+          <strong>EASE AFRICA — Healthy African Families</strong>
+          <p>Addis Ababa, Ethiopia · <a href="mailto:admin@easeafrica.org.et">admin@easeafrica.org.et</a></p>
+          <nav aria-label="Footer navigation">
+            <a href="about.html">About &amp; Governance</a>
+            <a href="ai-solutions.html">AI Solutions</a>
+            <a href="consultancy.html">Consultancy</a>
+            <a href="programs.html">Programs &amp; Impact</a>
+            <a href="/admin">Portal login</a>
+          </nav>
+          <p>© <span data-current-year>2026</span> EASE AFRICA. All rights reserved.</p>
         </div>
       </footer>
 
     </main>
   </div>
 
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-      const mobileBtn = document.getElementById('mobileMenuBtn');
-      const mobileMenu = document.getElementById('mobileMenu');
-      const menuIcon = document.getElementById('menuIcon');
-      const closeIcon = document.getElementById('closeIcon');
-      const navLinks = document.querySelectorAll('.nav-mobile-link');
-
-      function toggleMenu() {
-        const isHidden = mobileMenu.classList.contains('opacity-0');
-        if (isHidden) {
-          mobileMenu.classList.remove('opacity-0', 'invisible', 'pointer-events-none');
-          menuIcon.classList.add('hidden');
-          closeIcon.classList.remove('hidden');
-          document.body.style.overflow = 'hidden';
-        } else {
-          mobileMenu.classList.add('opacity-0', 'invisible', 'pointer-events-none');
-          menuIcon.classList.remove('hidden');
-          closeIcon.classList.add('hidden');
-          document.body.style.overflow = '';
-        }
-      }
-
-      if (mobileBtn) mobileBtn.addEventListener('click', toggleMenu);
-      navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-          mobileMenu.classList.add('opacity-0', 'invisible', 'pointer-events-none');
-          menuIcon.classList.remove('hidden');
-          closeIcon.classList.add('hidden');
-          document.body.style.overflow = '';
-        });
-      });
-    });
-  </script>
+  <script src="./site-enhancements.js" defer></script>
 </body>
 </html>

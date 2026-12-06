@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "matyas.demesew@easeafrica.org.et",
+    "full_name": "Dr. Matyas Demesew Mengesha",
+    "role": "admin",
+    "password_hash": "6428a6afea1ed66b53bfd106b488cf29d27c12871d1b59acdc2329adeb473f724907463ea31dff334747d1c37f3d5930ed8873045f16e44b661dfd7e635c905a",
+    "salt": "f2e66e18d482ffaae83fa541075dbff0",
+    "is_active": 1,
+    "created_at": "2026-10-02T17:03:28.336Z"
+  },
+  {
+    "id": 2,
+    "username": "haile",
+    "email": "hailegiorgis.yirgu@easeafrica.org.et",
+    "full_name": "Dr. Haile-Giorgis Yirgu",
+    "role": "consultancy_lead",
+    "password_hash": "e76bb443cbf09303b73067cd1b0af47834c4c52f8b6105ae273f701e5efc263df42a02db29ad8b096b2bfec18e7ea986d61cb3053bae5a40f6431646658e629d",
+    "salt": "6b65930f46059b333433d3ee510c9028",
+    "is_active": 1,
+    "created_at": "2026-10-02T17:03:28.464Z"
+  },
+  {
+    "id": 3,
+    "username": "aiteam",
+    "email": "ai.desk@easeafrica.org.et",
+    "full_name": "EASE AFRICA AI Engineering Desk",
+    "role": "tech_lead",
+    "password_hash": "e6820763358f386b8505fb1657c01e415dcf221a64ec1cd2f7f009b3a1074e1a1601a80602e1c39ecb7af686ea848cbab83bad075c71730773959237d1b0e117",
+    "salt": "29c2d7facf09de3179c8a483aaa2e9d7",
+    "is_active": 1,
+    "created_at": "2026-10-02T17:03:28.598Z"
+  },
+  {
+    "id": 4,
+    "username": "staff",
+    "email": "admin@easeafrica.org.et",
+    "full_name": "Front Office & Communications Staff",
+    "role": "viewer",
+    "password_hash": "48672b1b6159a2ecc11d13a5b8ee71e8e3a2c6eac6257c8f9735ca637790d6793615919beabc65a3c6f6a2abc532228df6f345795e9a37565d9f901be288e450",
+    "salt": "ef5d67c28e965a47a27f094aa1b48222",
+    "is_active": 1,
+    "created_at": "2026-10-02T17:03:28.731Z"
+  }
+]

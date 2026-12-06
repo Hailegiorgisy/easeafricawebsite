@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>ECG → Aortic Stenosis Predictor</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #e8eef2;
+    min-height: 100vh;
+    padding: 24px;
+  }
+  h1 { text-align: center; margin-bottom: 6px; color: #7fd8ff; }
+  .subtitle { text-align: center; color: #9bb3c4; margin-bottom: 24px; font-size: 14px; }
+  .container { max-width: 1280px; margin: 0 auto; }
+  .card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(8px);
+  }
+  .card h3 { color: #7fd8ff; margin-bottom: 14px; }
+
+  .drop-zone {
+    border: 2px dashed #4aa3d1;
+    border-radius: 12px;
+    padding: 40px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: rgba(74,163,209,0.05);
+  }
+  .drop-zone:hover, .drop-zone.dragover {
+    background: rgba(74,163,209,0.15);
+    border-color: #7fd8ff;
+  }
+  .drop-zone img { max-width: 100%; max-height: 280px; border-radius: 8px; margin-top: 12px; }
+
+  .grid-12 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .lead-box {
+    background: #000;
+    border: 1px solid #2a4a5a;
+    border-radius: 6px;
+    padding: 4px;
+  }
+  .lead-box canvas { width: 100%; height: 100px; display: block; }
+  .lead-label {
+    font-size: 11px; color: #7fd8ff; font-weight: bold;
+    text-align: center; padding: 2px 0;
+  }
+
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+  }
+  .meta-item {
+    background: rgba(0,0,0,0.25);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .meta-item .label { font-size: 11px; color: #9bb3c4; text-transform: uppercase; letter-spacing: 0.5px; }
+  .meta-item .value { font-size: 16px; color: #e8eef2; margin-top: 4px; font-weight: 600; }
+
+  .digitized-img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: #fff;
+    margin-bottom: 14px;
+  }
+
+  .btn-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+  .btn {
+    background: #2563eb; color: white; border: none;
+    padding: 10px 18px; border-radius: 8px; font-size: 14px;
+    cursor: pointer; text-decoration: none; display: inline-block;
+    transition: background 0.2s;
+  }
+  .btn:hover { background: #1d4ed8; }
+  .btn.secondary { background: #475569; }
+  .btn.secondary:hover { background: #334155; }
+
+  .result-box { text-align: center; padding: 20px; }
+  .probability { font-size: 72px; font-weight: bold; margin: 10px 0; transition: color 0.3s; }
+  .risk-label { font-size: 22px; margin-bottom: 12px; transition: color 0.3s; }
+  .bar { width: 100%; height: 14px; background: #1a2a35; border-radius: 7px; overflow: hidden; margin-top: 16px; }
+  .bar-fill { height: 100%; transition: width 1.2s ease-out; }
+  .risk-low        { color: #4ade80; }
+  .risk-moderate   { color: #fbbf24; }
+  .risk-high       { color: #f97316; }
+  .risk-very-high  { color: #ef4444; }
+
+  button.primary {
+    background: #2563eb; color: white; border: none;
+    padding: 12px 28px; border-radius: 8px; font-size: 15px;
+    cursor: pointer; margin-top: 14px; transition: background 0.2s;
+  }
+  button.primary:hover { background: #1d4ed8; }
+  button.primary:disabled { background: #555; cursor: not-allowed; }
+
+  .status { color: #9bb3c4; font-size: 13px; text-align: center; margin-top: 10px; min-height: 20px; }
+  .spinner {
+    display: inline-block; width: 14px; height: 14px;
+    border: 2px solid #7fd8ff; border-top-color: transparent;
+    border-radius: 50%; animation: spin 0.8s linear infinite;
+    vertical-align: middle; margin-right: 6px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .disclaimer { font-size: 11px; color: #7a8a95; text-align: center; margin-top: 20px; font-style: italic; }
+  .error { color: #ef4444; }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🫀 ECG → Aortic Stenosis Predictor</h1>
+  <p class="subtitle">Real digitization + mock AS prediction • Upload a 12-lead ECG image</p>
+
+  <!-- Upload -->
+  <div class="card">
+    <div id="dropZone" class="drop-zone">
+      <div> <strong>Drop ECG image here</strong> or click to browse</div>
+      <div style="font-size:12px;color:#9bb3c4;margin-top:6px;">PNG, JPG, JPEG supported</div>
+      <input type="file" id="fileInput" accept="image/*" style="display:none" />
+      <div id="preview"></div>
+    </div>
+    <div style="text-align:center;">
+      <button id="analyzeBtn" class="primary" disabled>Analyze ECG</button>
+    </div>
+    <div class="status" id="status"></div>
+  </div>
+
+  <!-- Digitized PNG -->
+  <div class="card" id="pngCard" style="display:none;">
+    <h3>📸 Digitized Output</h3>
+    <img id="digitizedImg" class="digitized-img" alt="Digitized ECG" />
+    <div class="btn-row">
+      <a id="pngDownload" class="btn secondary" download>⬇ Download PNG</a>
+      <a id="csvDownload" class="btn secondary" download>⬇ Download CSV</a>
+    </div>
+  </div>
+
+  <!-- Metadata -->
+  <div class="card" id="metaCard" style="display:none;">
+    <h3>📋 Digitization Metadata</h3>
+    <div class="meta-grid" id="metaGrid"></div>
+  </div>
+
+  <!-- 12-Lead Waveforms -->
+  <div class="card" id="leadsCard" style="display:none;">
+    <h3>️ Extracted 12-Lead Waveform</h3>
+    <div class="grid-12" id="leadsGrid"></div>
+  </div>
+
+  <!-- Prediction -->
+  <div class="card" id="resultCard" style="display:none;">
+    <div class="result-box">
+      <h3>Aortic Stenosis Probability</h3>
+      <div class="probability" id="probValue">--</div>
+      <div class="risk-label" id="riskLabel">Low Risk</div>
+      <div class="bar"><div class="bar-fill" id="barFill" style="width:0%"></div></div>
+      <p style="margin-top:18px;font-size:13px;color:#9bb3c4;">
+        Model confidence: <span id="confidence">--</span>
+      </p>
+    </div>
+  </div>
+
+  <p class="disclaimer">
+    ⚠️ Waveform digitization is real. AS probability is a MOCK for demonstration only.
+    Not for clinical use.
+  </p>
+</div>
+
+<script>
+const API_BASE = "http://localhost:5000";
+
+/* ---------- Upload ---------- */
+const dropZone   = document.getElementById('dropZone');
+const fileInput  = document.getElementById('fileInput');
+const preview    = document.getElementById('preview');
+const analyzeBtn = document.getElementById('analyzeBtn');
+const status     = document.getElementById('status');
+
+dropZone.addEventListener('click', () => fileInput.click());
+dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('dragover'); });
+dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+dropZone.addEventListener('drop', e => {
+  e.preventDefault(); dropZone.classList.remove('dragover');
+  if (e.dataTransfer.files[0]) handleFile(e.dataTransfer.files[0]);
+});
+fileInput.addEventListener('change', e => { if (e.target.files[0]) handleFile(e.target.files[0]); });
+
+let uploadedFile = null;
+function handleFile(file) {
+  if (!file.type.startsWith('image/')) { alert('Please upload an image.'); return; }
+  uploadedFile = file;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    preview.innerHTML = `<img src="${ev.target.result}" alt="ECG"/>`;
+    analyzeBtn.disabled = false;
+    status.textContent = `Loaded: ${file.name}`;
+  };
+  reader.readAsDataURL(file);
+}
+
+/* ---------- Draw lead ---------- */
+function drawLead(canvas, data) {
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.fillStyle = '#000'; ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle = 'rgba(120,30,30,0.35)'; ctx.lineWidth = 1;
+  for (let x = 0; x < W; x += 20) { ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,H); ctx.stroke(); }
+  for (let y = 0; y < H; y += 20) { ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke(); }
+  if (!data || data.length === 0) return;
+  let min = Math.min(...data), max = Math.max(...data);
+  const range = max - min || 1;
+  const pad = range * 0.1; min -= pad; max += pad;
+  ctx.strokeStyle = '#00ff88'; ctx.lineWidth = 1.5; ctx.beginPath();
+  for (let i = 0; i < data.length; i++) {
+    const x = (i / (data.length - 1)) * W;
+    const y = H - ((data[i] - min) / (max - min)) * H;
+    if (i === 0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+  }
+  ctx.stroke();
+}
+
+/* ---------- Mock AS model ---------- */
+function mockAorticStenosisModel(leadsData, seed) {
+  const rng = mulberry32(seed);
+  const branch = rng();
+  const prob = branch < 0.8 ? 5 + rng() * 54 : 60 + rng() * 35;
+  const confidence = 0.78 + rng() * 0.18;
+  let risk;
+  if (prob < 30) risk = 'Low';
+  else if (prob < 60) risk = 'Moderate';
+  else if (prob < 80) risk = 'High';
+  else risk = 'Very High';
+  return { probability: prob, confidence, risk };
+}
+function mulberry32(a) {
+  return function() {
+    a |= 0; a = a + 0x6D2B79F5 | 0;
+    let t = a;
+    t = Math.imul(t ^ t >>> 15, t | 1);
+    t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+
+/* ---------- Orchestrate ---------- */
+analyzeBtn.addEventListener('click', async () => {
+  if (!uploadedFile) return;
+  analyzeBtn.disabled = true;
+
+  // Hide previous results
+  ['pngCard','metaCard','leadsCard','resultCard'].forEach(id =>
+    document.getElementById(id).style.display = 'none');
+
+  status.innerHTML = '<span class="spinner"></span>Uploading & running digitizer...';
+  const formData = new FormData();
+  formData.append('file', uploadedFile);
+
+    let response, data;
+  try {
+    status.innerHTML = '<span class="spinner"></span>Uploading image & running real A/D converter...';
+    response = await fetch(`${API_BASE}/api/digitize`, { method: 'POST', body: formData });
+    
+    // Read response as text first to safely handle both JSON and raw error strings
+    const responseText = await response.text();
+    
+    if (!response.ok) {
+      throw new Error(`Server returned ${response.status}: ${responseText}`);
+    }
+    
+    try {
+      data = JSON.parse(responseText);
+    } catch (e) {
+      throw new Error(`Invalid JSON response from server: ${responseText.substring(0, 200)}`);
+    }
+  } catch (err) {
+    console.error("Detailed fetch error:", err);
+    status.innerHTML = `<span class="error">❌ Error: ${err.message}. <br><small>Check browser console (F12) and server terminal for details.</small></span>`;
+    analyzeBtn.disabled = false;
+    return;
+  }
+
+  // --- PNG ---
+  if (data.png_url) {
+    document.getElementById('digitizedImg').src = `${API_BASE}${data.png_url}`;
+    document.getElementById('pngDownload').href = `${API_BASE}${data.png_url}?download=1`;
+    document.getElementById('pngCard').style.display = 'block';
+  }
+  document.getElementById('csvDownload').href = `${API_BASE}${data.csv_download}`;
+
+  // --- Metadata ---
+  const meta = data.metadata || {};
+  const metaGrid = document.getElementById('metaGrid');
+  metaGrid.innerHTML = '';
+  const metaFields = [
+    { key: 'lead_layout',   label: 'Lead Layout',   icon: '📐' },
+    { key: 'matching_cost', label: 'Matching Cost', icon: '🎯' },
+    { key: 'is_flipped',    label: 'Is Flipped',    icon: '🔄' },
+    { key: 'file_path',     label: 'File Path',     icon: '📁' },
+  ];
+  metaFields.forEach(f => {
+    if (meta[f.key] !== undefined && meta[f.key] !== '') {
+      const div = document.createElement('div');
+      div.className = 'meta-item';
+      div.innerHTML = `<div class="label">${f.icon} ${f.label}</div>
+                       <div class="value">${meta[f.key]}</div>`;
+      metaGrid.appendChild(div);
+    }
+  });
+  if (metaGrid.children.length > 0) {
+    document.getElementById('metaCard').style.display = 'block';
+  }
+
+  // --- Leads ---
+  status.innerHTML = '<span class="spinner"></span>Rendering waveforms...';
+  const grid = document.getElementById('leadsGrid');
+  grid.innerHTML = '';
+  const leads = data.leads || {};
+  const leadNames = Object.keys(leads);
+  if (leadNames.length === 0) {
+    status.innerHTML = '<span class="error">❌ No leads found in CSV.</span>';
+    analyzeBtn.disabled = false;
+    return;
+  }
+  leadNames.forEach(name => {
+    const box = document.createElement('div');
+    box.className = 'lead-box';
+    box.innerHTML = `<div class="lead-label">${name}</div>`;
+    const canvas = document.createElement('canvas');
+    canvas.width = 260; canvas.height = 100;
+    box.appendChild(canvas);
+    grid.appendChild(box);
+    drawLead(canvas, leads[name]);
+  });
+  document.getElementById('leadsCard').style.display = 'block';
+
+  // --- Prediction ---
+  status.innerHTML = '<span class="spinner"></span>Running AS prediction model...';
+  await new Promise(r => setTimeout(r, 700));
+
+  const seed = uploadedFile.name.length * 12345 + uploadedFile.size + leadNames.length;
+  const result = mockAorticStenosisModel(leads, seed);
+
+  document.getElementById('resultCard').style.display = 'block';
+  document.getElementById('probValue').textContent = result.probability.toFixed(1) + '%';
+  document.getElementById('riskLabel').textContent = result.risk + ' Risk';
+  document.getElementById('confidence').textContent = (result.confidence * 100).toFixed(1) + '%';
+
+  const probEl  = document.getElementById('probValue');
+  const riskEl  = document.getElementById('riskLabel');
+  const barFill = document.getElementById('barFill');
+  probEl.className = 'probability';
+  riskEl.className = 'risk-label';
+
+  if (result.probability < 30) {
+    probEl.classList.add('risk-low');       riskEl.classList.add('risk-low');
+    barFill.style.background = 'linear-gradient(90deg,#4ade80,#22c55e)';
+  } else if (result.probability < 60) {
+    probEl.classList.add('risk-moderate');  riskEl.classList.add('risk-moderate');
+    barFill.style.background = 'linear-gradient(90deg,#fbbf24,#f59e0b)';
+  } else if (result.probability < 80) {
+    probEl.classList.add('risk-high');      riskEl.classList.add('risk-high');
+    barFill.style.background = 'linear-gradient(90deg,#f97316,#ea580c)';
+  } else {
+    probEl.classList.add('risk-very-high'); riskEl.classList.add('risk-very-high');
+    barFill.style.background = 'linear-gradient(90deg,#ef4444,#dc2626)';
+  }
+  setTimeout(() => { barFill.style.width = result.probability + '%'; }, 50);
+
+  status.textContent = `✅ Done — ${leadNames.length} leads digitized. Layout: ${meta.lead_layout || 'unknown'}.`;
+  analyzeBtn.disabled = false;
+});
+</script>
+</body>
+</html>

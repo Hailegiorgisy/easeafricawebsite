@@ -5,8 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Programs & Field Impact | EASE AFRICA — Community Health, Lab & Training</title>
   <meta name="description" content="Explore EASE AFRICA's community health extension, clinical research laboratory, and healthcare capacity building programs in Ethiopia.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Programs &amp; Field Impact | EASE AFRICA">
+  <meta property="og:description" content="Community HIV prevention, clinical research laboratory studies, and healthcare capacity building across Ethiopia.">
+  <meta property="og:image" content="./Ease Africa_files/activity-hero-community-work.jpg">
   <link rel="icon" type="image/png" href="./Ease Africa_files/easeafrica-logo.png">
   <link rel="stylesheet" href="./Ease Africa_files/index-Lz2UWie1.css">
+  <link rel="stylesheet" href="./site-enhancements.css">
   <style>
     :root {
       --primary: #0f4044;
@@ -23,34 +28,151 @@
     .nav-link:hover, .nav-link.active { color: var(--primary); font-weight: 600; }
     .feature-card { background: white; border: 1px solid var(--border); border-radius: 20px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.03); transition: transform 0.2s; }
     .feature-card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px -5px rgba(15, 64, 68, 0.08); }
+    .program-filters{ background-color: #3498db;  color: Black;     padding: 20px; }  
   </style>
 </head>
 <body>
 
   <!-- Navigation Bar -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3">
-        <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA Logo" class="h-12 w-auto object-contain" onerror="this.src='./Ease Africa_files/easeafrica-logo-CYQNCWn3.jpg'">
-        <div>
-          <span class="font-extrabold text-xl tracking-tight block text-[#0f4044]">EASE AFRICA</span>
-          <span class="text-[10px] tracking-widest uppercase text-muted-foreground block font-semibold">Health AI & Public Health</span>
-        </div>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="index.html">
+        <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA">
+        <span class="site-brand-copy"><strong>EASE AFRICA</strong><small>Health AI &amp; Public Health</small></span>
       </a>
-      <nav class="hidden md:flex items-center gap-7">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="about.html" class="nav-link">About & Governance</a>
-        <a href="ai-solutions.html" class="nav-link">AI Solutions</a>
-        <a href="consultancy.html" class="nav-link">Consultancy Firm</a>
-        <a href="programs.html" class="nav-link active text-[#0f4044] font-semibold">Programs & Impact</a>
-        <a href="index.html#contact" class="nav-link">Contact</a>
+      <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-menu-label>Menu</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html" aria-current="page">Programs &amp; Impact</a>
+        <a href="index.html#contact" class="site-nav-cta">Partner with us</a>
       </nav>
-      <div class="flex items-center gap-3">
-        <a href="admin.html" class="text-xs font-semibold px-4 py-2 rounded-lg border border-border text-slate-700 hover:bg-slate-50 transition-all">Portal Login</a>
-        <a href="index.html#contact" class="text-xs font-semibold px-4 py-2.5 rounded-lg bg-[#0f4044] text-white hover:bg-[#0c3336] transition-all shadow-sm">Partner With Us</a>
-      </div>
     </div>
   </header>
+
+
+  <!-- Interactive Ethiopia Regional Footprint (Inspired by AI4PEP) -->
+  <section id="regional-footprint" class="py-12 bg-[#f8fafc] border-t border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-6">
+        <span class="text-xs font-bold text-amber-700 uppercase tracking-widest block mb-1">National &amp; Regional Presence</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f4044] tracking-tight">EASE AFRICA Footprint Across Ethiopia</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">Hover or tap any pinned location on the Ethiopian map to inspect our active pilots, evaluations, campaigns, and partners.</p>
+      </div>
+
+      <div class="max-w-6xl mx-auto interactive-panel">
+        <div class="grid lg:grid-cols-12 gap-6 items-center">
+          <!-- Visual Ethiopia Regional Map Image with Interactive SVG Pin Overlay -->
+          <div class="lg:col-span-6">
+            <div class="eth-map-wrap" id="eth-map-container">
+              <div id="eth-map-tooltip" class="eth-map-tooltip" role="status" aria-live="polite"></div>
+              <div class="relative w-full">
+                <img src="./Ease Africa_files/ethiopia-regional-map.png" alt="Official regional map of Ethiopia showing EASE AFRICA operational sites" class="w-full h-auto block select-none">
+                <svg viewBox="0 0 646 519" class="absolute inset-0 w-full h-full" role="img" aria-label="Interactive EASE AFRICA pins on the map of Ethiopia">
+                  <!-- EASE AFRICA Pinned Locations -->
+                  <g class="eth-map-pin is-active" data-map-pin="addis" tabindex="0" role="button" aria-label="Addis Ababa">
+                    <circle class="eth-map-pulse" cx="245" cy="242" r="10" fill="#d97706" />
+                    <circle cx="245" cy="242" r="8" fill="#f59e0b" stroke="#0b2f32" stroke-width="2.2" />
+                    <text x="256" y="246" fill="#0b2f32" stroke="#ffffff" stroke-width="3" paint-order="stroke" font-size="12" font-weight="800">Addis Ababa</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="debre_birhan" tabindex="0" role="button" aria-label="Debre Birhan and North Shewa">
+                    <circle class="eth-map-pulse" cx="268" cy="212" r="9" fill="#d97706" />
+                    <circle cx="268" cy="212" r="6.5" fill="#d97706" stroke="#ffffff" stroke-width="1.8" />
+                    <text x="278" y="215" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Debre Birhan</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="dessie" tabindex="0" role="button" aria-label="Dessie">
+                    <circle class="eth-map-pulse" cx="275" cy="170" r="9" fill="#d97706" />
+                    <circle cx="275" cy="170" r="6.5" fill="#d97706" stroke="#ffffff" stroke-width="1.8" />
+                    <text x="285" y="173" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Dessie</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="debre_markos" tabindex="0" role="button" aria-label="Debre Markos">
+                    <circle class="eth-map-pulse" cx="206" cy="192" r="9" fill="#d97706" />
+                    <circle cx="206" cy="192" r="6.5" fill="#d97706" stroke="#ffffff" stroke-width="1.8" />
+                    <text x="128" y="195" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Debre Markos</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="gonder" tabindex="0" role="button" aria-label="Gonder">
+                    <circle class="eth-map-pulse" cx="188" cy="118" r="9" fill="#d97706" />
+                    <circle cx="188" cy="118" r="6.5" fill="#d97706" stroke="#ffffff" stroke-width="1.8" />
+                    <text x="198" y="121" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Gonder</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="afar" tabindex="0" role="button" aria-label="Afar Region">
+                    <circle class="eth-map-pulse" cx="340" cy="145" r="9" fill="#d97706" />
+                    <circle cx="340" cy="145" r="7.5" fill="#f59e0b" stroke="#0b2f32" stroke-width="2" />
+                    <text x="351" y="149" fill="#0b2f32" stroke="#ffffff" stroke-width="3" paint-order="stroke" font-size="11" font-weight="800">Afar</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="gambella" tabindex="0" role="button" aria-label="Gambella 5 Refugee Camps">
+                    <circle class="eth-map-pulse" cx="66" cy="306" r="9" fill="#d97706" />
+                    <circle cx="66" cy="306" r="7.5" fill="#f59e0b" stroke="#0b2f32" stroke-width="2" />
+                    <text x="77" y="310" fill="#0b2f32" stroke="#ffffff" stroke-width="3" paint-order="stroke" font-size="11" font-weight="800">Gambella (5 Camps)</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="assosa" tabindex="0" role="button" aria-label="Assosa">
+                    <circle class="eth-map-pulse" cx="104" cy="202" r="9" fill="#d97706" />
+                    <circle cx="104" cy="202" r="6.5" fill="#d97706" stroke="#ffffff" stroke-width="1.8" />
+                    <text x="114" y="205" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Assosa</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="southwest" tabindex="0" role="button" aria-label="South West Mizan and Bonga">
+                    <circle class="eth-map-pulse" cx="154" cy="342" r="9" fill="#d97706" />
+                    <circle cx="154" cy="342" r="7" fill="#f59e0b" stroke="#0b2f32" stroke-width="1.8" />
+                    <text x="164" y="346" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Mizan / Bonga</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="south_central" tabindex="0" role="button" aria-label="Central Ethiopia, South Ethiopia and Sidama">
+                    <circle class="eth-map-pulse" cx="236" cy="336" r="9" fill="#d97706" />
+                    <circle cx="236" cy="336" r="7" fill="#d97706" stroke="#ffffff" stroke-width="1.8" />
+                    <text x="246" y="340" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Sidama / South</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="oromia_south" tabindex="0" role="button" aria-label="Bale and Yabelo">
+                    <circle class="eth-map-pulse" cx="288" cy="398" r="9" fill="#d97706" />
+                    <circle cx="288" cy="398" r="6.5" fill="#d97706" stroke="#ffffff" stroke-width="1.8" />
+                    <text x="298" y="401" fill="#0b2f32" stroke="#ffffff" stroke-width="2.8" paint-order="stroke" font-size="10.5" font-weight="700">Bale &amp; Yabelo</text>
+                  </g>
+
+                  <g class="eth-map-pin" data-map-pin="east" tabindex="0" role="button" aria-label="Harar, Dire Dawa, Chiro and Bulga">
+                    <circle class="eth-map-pulse" cx="388" cy="244" r="9" fill="#d97706" />
+                    <circle cx="388" cy="244" r="7.5" fill="#f59e0b" stroke="#0b2f32" stroke-width="2" />
+                    <text x="399" y="248" fill="#0b2f32" stroke="#ffffff" stroke-width="3" paint-order="stroke" font-size="11" font-weight="800">Dire Dawa &amp; Harar</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Site Activity Detail Panel -->
+          <div class="lg:col-span-6 space-y-4">
+            <div class="bg-white rounded-2xl border border-border p-5 space-y-3 shadow-sm">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span id="region-badge" class="inline-block text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200">National Hub &amp; Municipal Pre-MoU</span>
+                <span class="text-[11px] font-semibold text-amber-700">12 Operational Hubs &amp; Towns</span>
+              </div>
+              <h3 id="region-title" class="text-2xl font-bold text-[#0f4044]">Addis Ababa</h3>
+              <p id="region-desc" class="text-xs sm:text-sm text-slate-600 leading-relaxed"></p>
+              <div id="region-tags" class="flex flex-wrap gap-1.5 pt-1"></div>
+            </div>
+
+            <div class="bg-[#0b2f32] text-white rounded-2xl p-4 space-y-2 border border-amber-400/40">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-amber-300">Collaborating Institutions &amp; Languages</div>
+              <p id="region-partners" class="text-xs text-white/90 leading-relaxed"></p>
+              <p id="region-langs" class="text-[11px] font-semibold text-amber-200 pt-1 border-t border-white/15"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- Hero Header -->
   <section class="py-16 md:py-20 bg-gradient-to-b from-[#f8fafc] to-white border-b border-border">
@@ -65,8 +187,20 @@
     </div>
   </section>
 
+  <section class="py-8 bg-white" aria-label="Filter program areas">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="program-filters" role="group" aria-label="Filter programs">
+        <button class="program-filter" type="button" data-program-filter="all" aria-pressed="true">All programs</button>
+        <button class="program-filter" type="button" data-program-filter="community" aria-pressed="false">Community health</button>
+        <button class="program-filter" type="button" data-program-filter="research" aria-pressed="false">Clinical research</button>
+        <button class="program-filter" type="button" data-program-filter="training" aria-pressed="false">Training</button>
+      </div>
+      <p class="program-filter-status" data-program-filter-status aria-live="polite">Showing all program areas.</p>
+    </div>
+  </section>
+
   <!-- Section 1: Community Health Work -->
-  <section class="py-16 bg-white">
+  <section class="py-16 bg-white" data-program-category="community">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
         <div>
@@ -91,33 +225,34 @@
         </div>
       </div>
 
-      <!-- Field Action Photos Grid -->
-      <div class="grid md:grid-cols-2 gap-8 items-center pt-8 border-t border-border">
-        <div class="rounded-2xl overflow-hidden shadow border border-border">
-          <img src="./Ease Africa_files/activity-community-outreach-fsw.jpg" alt="Community Health Outreach Session" class="w-full h-auto object-cover">
+      <!-- Field Action & Community Resilience Cards -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 pt-6 border-t border-border">
+        <div class="p-4 rounded-xl bg-[#f8fafc] border border-border">
+          <span class="text-[10px] font-bold uppercase text-amber-700">Refugee &amp; Humanitarian</span>
+          <h4 class="font-bold text-sm text-[#0f4044] mt-1">5 Gambella Refugee Camps</h4>
+          <p class="text-xs text-slate-600 mt-1">Mass nutrition and health screening with specialized service integration across 5 refugee camp settings.</p>
         </div>
-        <div>
-          <h3 class="text-xl font-bold text-[#0f4044] mb-3">Frontline Peer Navigation & Retention Support</h3>
-          <p class="text-sm text-slate-600 leading-relaxed mb-4">
-            Our field research demonstrates that the first 90 days of chronic therapy are critical. Through community health workers and peer navigators equipped with simple mobile digital tools, EASE AFRICA has maintained treatment retention rates exceeding 92% in challenging operational environments.
-          </p>
-          <div class="grid grid-cols-2 gap-4 text-center mt-6">
-            <div class="p-4 rounded-xl bg-[#f8fafc] border border-border">
-              <div class="text-2xl font-extrabold text-[#0f4044]">92%+</div>
-              <div class="text-xs text-slate-500 mt-1">6-Month Retention Rate</div>
-            </div>
-            <div class="p-4 rounded-xl bg-[#f8fafc] border border-border">
-              <div class="text-2xl font-extrabold text-[#d97706]">4,500+</div>
-              <div class="text-xs text-slate-500 mt-1">Clients Reached Directly</div>
-            </div>
-          </div>
+        <div class="p-4 rounded-xl bg-[#f8fafc] border border-border">
+          <span class="text-[10px] font-bold uppercase text-emerald-700">North Shewa · Debre Birhan</span>
+          <h4 class="font-bold text-sm text-[#0f4044] mt-1">5 Tsebel Care Re-Integration</h4>
+          <p class="text-xs text-slate-600 mt-1">Re-integrating diabetes, HIV, and mental health care interrupters back into outreach healthcare across 5 Tsebel sites.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-[#f8fafc] border border-border">
+          <span class="text-[10px] font-bold uppercase text-amber-700">AMR &amp; One Health</span>
+          <h4 class="font-bold text-sm text-[#0f4044] mt-1">8-Town AMR Stewardship</h4>
+          <p class="text-xs text-slate-600 mt-1">3-week private health sector antimicrobial resistance (AMR) stewardship campaign paired with a One Health early-warning tool.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-[#f8fafc] border border-border">
+          <span class="text-[10px] font-bold uppercase text-emerald-700">Youth &amp; Key Populations</span>
+          <h4 class="font-bold text-sm text-[#0f4044] mt-1">AGYW CSE &amp; PWIDs Tools</h4>
+          <p class="text-xs text-slate-600 mt-1">Out-of-school AGYW digitalized CSE risk-reduction pilot and custom digital monitoring tools for PWIDs outreach.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Section 2: Clinical Research & AI Lab -->
-  <section class="py-16 bg-[#f8fafc] border-y border-border">
+  <section class="py-16 bg-[#f8fafc] border-y border-border" data-program-category="research">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div class="order-2 lg:order-1 rounded-2xl overflow-hidden shadow-lg border border-border">
@@ -129,18 +264,18 @@
           <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-4">
             The EASE AFRICA Clinical Research Center unites laboratory sciences with algorithmic computation. We conduct empirical investigations in multi-site hospital networks to validate predictive models, biomarkers, and decision support tools.
           </p>
-          <ul class="space-y-3 text-sm text-slate-700">
+          <ul class="space-y-2.5 text-sm text-slate-700">
             <li class="flex items-start gap-3">
-              <span class="text-emerald-700 font-bold mt-0.5">🔬</span>
-              <span><strong>Viral Hepatitis Staging:</strong> Synthesizing HBsAg, HBV DNA viral load, ALT, and non-invasive fibrosis scores (APRI/FIB-4) to triage patients who require antiviral therapy.</span>
+              <span class="text-emerald-700 font-bold mt-0.5 text-xs" aria-hidden="true">CDSS</span>
+              <span><strong>3 AI-Based CDSS (Under Review):</strong> HEPAI (Hepatitis Hub-and-Spoke), HIV MACE-CDSS (cardiovascular events), and HIV High-VL personalized intervention CDSS.</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="text-emerald-700 font-bold mt-0.5">📊</span>
-              <span><strong>Multimorbidity & CVD Risk:</strong> Longitudinal cohort modeling to estimate cardiovascular and metabolic risks among people living with chronic infections.</span>
+              <span class="text-amber-700 font-bold mt-0.5 text-xs" aria-hidden="true">ECG</span>
+              <span><strong>ECG-EASEAFRICA (84% AUC):</strong> Analog-to-digital pipeline converting 12-lead ECG images into calibrated 2D voltage waveforms to predict Aortic Stenosis (0–100%).</span>
             </li>
             <li class="flex items-start gap-3">
-              <span class="text-emerald-700 font-bold mt-0.5">🤖</span>
-              <span><strong>EMR Machine Learning Integration:</strong> Developing lightweight supervised classifiers (Random Forest, XGBoost) calibrated specifically for resource-limited hospital settings.</span>
+              <span class="text-emerald-700 font-bold mt-0.5 text-xs" aria-hidden="true">EVAL</span>
+              <span><strong>5 Field Evaluations &amp; Surveillance Outputs:</strong> AGYW risk-reduction midterm; North Shewa (Epherata Gidem) COVID-19 endline; PWIDs field mapping; 5-camp Gambella nutrition/health surveillance; and multi-city air pollution &amp; respiratory health study.</span>
             </li>
           </ul>
         </div>
@@ -149,7 +284,7 @@
   </section>
 
   <!-- Section 3: Capacity Building & Training -->
-  <section class="py-16 bg-white">
+  <section class="py-16 bg-white" data-program-category="training">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div>
@@ -160,30 +295,223 @@
           </p>
           <div class="space-y-3 mt-6">
             <div class="p-4 rounded-xl bg-slate-50 border border-border">
-              <h4 class="font-bold text-sm text-[#0f4044]">Digital Literacy for Primary Healthcare Workers</h4>
-              <p class="text-xs text-slate-600 mt-1">Training frontline providers to navigate electronic health registers, automated SMS notification systems, and mobile job-aids.</p>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+                <h4 class="font-bold text-sm text-[#0f4044]">Open Course: AI for Healthcare Professionals</h4>
+                <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">Open for Enrollment</span>
+              </div>
+              <p class="text-xs text-slate-600">Graduate AI &amp; Health Informatics trainings delivered with <strong>Addis Ababa University (AAU)</strong> and <strong>Victory College of Health Science (Debre Birhan &amp; Dessie)</strong> — contributing to 6,000+ providers addressed.</p>
             </div>
             <div class="p-4 rounded-xl bg-slate-50 border border-border">
-              <h4 class="font-bold text-sm text-[#0f4044]">Health Data Quality Auditing (DQA) & DHIS2</h4>
-              <p class="text-xs text-slate-600 mt-1">Empowering monitoring and evaluation officers to eliminate reporting discrepancies, track vital statistics, and support evidence-based district planning.</p>
+              <h4 class="font-bold text-sm text-[#0f4044]">4-Year Substance Abuse &amp; Mental Health Awareness</h4>
+              <p class="text-xs text-slate-600 mt-1">Four consecutive years of annual month-long mental health and substance abuse awareness campaigns across Central Ethiopia, South Ethiopia, Addis Ababa, Gambella, Harar, Dire Dawa, Debre Markos, Assosa, and Gonder.</p>
             </div>
           </div>
         </div>
         <div class="rounded-2xl overflow-hidden shadow-lg border border-border">
-          <img src="./Ease Africa_files/activity-hero-capacity-building.jpg" alt="Healthcare Professional Capacity Building in Lecture Hall" class="w-full h-auto object-cover">
+          <img loading="lazy" src="./Ease Africa_files/activity-hero-capacity-building.jpg" alt="Healthcare Professional Capacity Building in Lecture Hall" class="w-full h-auto object-cover">
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Resource & Knowledge Hub (Real Policy, AI, Research & Python Library) -->
+  <section id="resource-hub" class="py-12 bg-white border-t border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+        <div>
+          <span class="text-xs font-bold text-amber-700 uppercase tracking-widest block mb-1">Open Resource &amp; Knowledge Hub</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#0f4044] tracking-tight">Ethiopian Health Policies, AI Guides &amp; Toolkits</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            Alongside our 12 scholarly outputs (developed with donor and government partners) and 3 AI CDSS under review, explore curated policy documents, AI/ML guides, and research toolkits.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2" role="group" aria-label="Filter resource library">
+          <button type="button" class="program-filter" data-res-filter="all" aria-pressed="true">All Resources</button>
+          <button type="button" class="program-filter" data-res-filter="policy" aria-pressed="false">Ethiopian Policy</button>
+          <button type="button" class="program-filter" data-res-filter="ai" aria-pressed="false">AI &amp; Digital Health</button>
+          <button type="button" class="program-filter" data-res-filter="python" aria-pressed="false">Python &amp; Data</button>
+          <button type="button" class="program-filter" data-res-filter="research" aria-pressed="false">Research Guides</button>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <a href="./Resource%20Hub/AI-Policy-Ethiopia-English%20and%20Amharic%20version-%E1%8B%A8AI%20%E1%8D%96%E1%88%8A%E1%88%B2%202024%20doc.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="policy">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">Policy · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Ethiopia National AI Policy (2024, EN &amp; አማ)</h4>
+            <p class="text-xs text-slate-600 mt-1">Bilingual English and Amharic national Artificial Intelligence policy framework.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/Digital-Ethiopia-2025-Strategy-english.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="policy">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">Strategy · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Digital Ethiopia 2025 Strategy</h4>
+            <p class="text-xs text-slate-600 mt-1">National digital transformation blueprint for inclusive service delivery.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/Health%20Policy%20Ethiopia%20Revised.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="policy">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">Policy · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Health Policy of Ethiopia (Revised)</h4>
+            <p class="text-xs text-slate-600 mt-1">Revised national health policy guiding primary care, equity, and resilience.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/HSDIP2016-18_final.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="policy">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">MoH Plan · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Health Sector Development &amp; Investment Plan (HSDIP)</h4>
+            <p class="text-xs text-slate-600 mt-1">Ministry of Health strategic investment priorities (2016–2018 E.C.).</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/One-Health-Strategic-Plan-FINAL.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="policy">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">One Health · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">National One Health Strategic Plan</h4>
+            <p class="text-xs text-slate-600 mt-1">Cross-sectoral framework for AMR, zoonotic surveillance, and environmental health.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/National%20Health%20Innovation%20Guide.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="policy">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">Innovation · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">National Health Innovation Guide &amp; Ecosystem Map</h4>
+            <p class="text-xs text-slate-600 mt-1">Guidance for scaling validated digital health innovations within Ethiopia.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/Al%20in%20Ethiopian%20Healthcare_%20Opportunities,%20Challenges,%20and%20Strategic%20Pathways%5B.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="ai">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Health AI · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">AI in Ethiopian Healthcare: Opportunities &amp; Pathways</h4>
+            <p class="text-xs text-slate-600 mt-1">Strategic review of clinical AI adoption, challenges, and local pathways.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/REGULATORY%20REQUIREMENTS%20OF%20ARTIFICIAL%20INTELLIGENCE%20AND%20MACHINE%20LEARNING%20-AI-ML-ENABLED%20MEDICAL%20DEVICES.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="ai">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Regulation · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Regulatory Requirements for AI/ML Medical Devices</h4>
+            <p class="text-xs text-slate-600 mt-1">Governance and safety standards for clinical AI/ML decision support systems.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/laveraging%20ai%20for%20one%20health.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="ai">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">One Health AI · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Leveraging AI for One Health</h4>
+            <p class="text-xs text-slate-600 mt-1">Applying machine learning to AMR early warning and zoonotic disease surveillance.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/Data%20Science%20and%20Machine%20Learning%20in%20Healthcare_%20How%20to%20get%20started.docx" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="python">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Handbook · DOCX</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Data Science &amp; ML in Healthcare: Getting Started</h4>
+            <p class="text-xs text-slate-600 mt-1">Practical starter guide for clinicians and health informaticians.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Download Guide →</span>
+        </a>
+
+        <a href="./Resource%20Hub/Python%20Machine%20Learning%20Case%20Studies%20(1).pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="python">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Python &amp; ML · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Python Machine Learning Case Studies &amp; Cheat Sheet</h4>
+            <p class="text-xs text-slate-600 mt-1">Applied Python workflows for predictive modeling and data science.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/WEBSITES%20FOR%20FREE%20HEALTHCARE%20DATASETS.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="python">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">Datasets · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Websites for Free Healthcare Datasets</h4>
+            <p class="text-xs text-slate-600 mt-1">Curated open repositories for clinical and public health AI training.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/Research%20methodology%20kothari.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="research">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">Textbook · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Research Methodology (Kothari)</h4>
+            <p class="text-xs text-slate-600 mt-1">Foundational reference for study design, sampling, and statistical inference.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/Research%20Proposal%20Writing%20Guideline.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="research">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 inline-block mb-2">Guideline · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">Research Proposal &amp; Thesis Writing Guidelines</h4>
+            <p class="text-xs text-slate-600 mt-1">Structured templates for graduate and clinical research proposals.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+
+        <a href="./Resource%20Hub/AI%20adoption%20in%20WHO%20European%20region.pdf" target="_blank" rel="noopener" class="pillar-card p-4" data-res-cat="ai">
+          <div>
+            <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-emerald-50 text-[#0f4044] border border-emerald-200 inline-block mb-2">WHO Report · PDF</span>
+            <h4 class="font-bold text-sm text-[#0f4044]">AI Adoption in Health Systems (WHO Reference)</h4>
+            <p class="text-xs text-slate-600 mt-1">Comparative global benchmarks on governance, safety, and digital health readiness.</p>
+          </div>
+          <span class="text-xs font-bold text-[#0f4044] mt-3 inline-block">Open Document →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-[#f8fafc] border-t border-border" aria-labelledby="program-faq-title">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-8">
+        <span class="text-xs font-bold text-[#0f4044] uppercase tracking-widest block mb-2">Working together</span>
+        <h2 class="text-3xl font-extrabold text-[#0f4044] tracking-tight" id="program-faq-title">Program Questions</h2>
+      </div>
+      <div class="program-faq">
+        <details>
+          <summary>How can an organization discuss a program partnership?</summary>
+          <p>Use the contact form on the <a href="index.html#contact">EASE AFRICA contact page</a> to describe your organization, location, and area of interest.</p>
+        </details>
+        <details>
+          <summary>What kinds of work can partners explore?</summary>
+          <p>Current areas include community health outreach, clinical research and digital health, and healthcare workforce training.</p>
+        </details>
+        <details>
+          <summary>Can I request more information about a specific program?</summary>
+          <p>Yes. Include the program area and your questions in the contact form, and the team can direct your inquiry appropriately.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer -->
-  <footer class="bg-[#0f4044] text-white py-12 border-t border-[#16565c]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-white/70">
-      <p class="font-medium text-white mb-1">EASE AFRICA — Healthy African Families</p>
-      <p>Registered Civil Society Organization under ACSO Reg. No. 7183 • Addis Ababa, Ethiopia</p>
-      <p class="mt-4">© 2026 EASE AFRICA. All Rights Reserved.</p>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <strong>EASE AFRICA — Healthy African Families</strong>
+      <p>Addis Ababa, Ethiopia · <a href="mailto:admin@easeafrica.org.et">admin@easeafrica.org.et</a></p>
+      <nav aria-label="Footer navigation">
+        <a href="about.html">About &amp; Governance</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html">Programs &amp; Impact</a>
+        <a href="/admin">Portal login</a>
+      </nav>
+      <p>© <span data-current-year>2026</span> EASE AFRICA. All rights reserved.</p>
     </div>
   </footer>
 
+  <script src="./site-enhancements.js" defer></script>
 </body>
 </html>
