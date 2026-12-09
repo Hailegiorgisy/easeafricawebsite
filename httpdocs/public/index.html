@@ -54,7 +54,28 @@
 <body>
 
   <!-- Navigation Bar -->
-  <div id="shared-header"></div>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="index.html">
+        <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA">
+        <span class="site-brand-copy"><strong>EASE AFRICA</strong><small>Health AI &amp; Public Health</small></span>
+      </a>
+      <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span data-menu-label>Menu</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html">Programs &amp; Impact</a>
+        <button type="button" class="lang-toggle-btn" data-lang-toggle aria-pressed="false" title="Switch between English and Amharic">አማ / EN</button>
+        <a href="#contact" class="site-nav-cta" data-i18n-am="ከእኛ ጋር ይስሩ">Partner with us</a>
+      </nav>
+    </div>
+  </header>
+
   <!-- First Section: Animated Green & Gold Achievements Banner -->
   <section id="achievements" class="achievements-banner py-6" aria-label="EASE AFRICA achievements and impact">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
@@ -397,7 +418,20 @@
   </section>
 
   <!-- Footer -->
- <div id="shared-footer"></div>
+  <footer class="site-footer">
+    <div class="site-footer-inner">
+      <strong>EASE AFRICA — Healthy African Families</strong>
+      <p>Addis Ababa, Ethiopia · <a href="mailto:admin@easeafrica.org.et">admin@easeafrica.org.et</a></p>
+      <nav aria-label="Footer navigation">
+        <a href="about.html">About</a>
+        <a href="ai-solutions.html">AI Solutions</a>
+        <a href="consultancy.html">Consultancy</a>
+        <a href="programs.html">Programs &amp; Impact</a>
+        <a href="/admin">Portal login</a>
+      </nav>
+      <p>© <span data-current-year>2026</span> EASE AFRICA. All rights reserved.</p>
+    </div>
+  </footer>
 
   <script src="./site-enhancements.js" defer></script>
 </body>

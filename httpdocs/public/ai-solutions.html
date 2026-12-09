@@ -45,7 +45,26 @@
 </head>
 <body class="bg-background text-foreground font-sans antialiased selection:bg-primary/20 selection:text-primary">
   <div id="root">
-    <div id="shared-header"></div>
+    <header class="site-header">
+      <div class="site-header-inner">
+        <a class="site-brand" href="index.html">
+          <img src="./Ease Africa_files/easeafrica-logo.png" alt="EASE AFRICA">
+          <span class="site-brand-copy"><strong>EASE AFRICA</strong><small>Health AI &amp; Public Health</small></span>
+        </a>
+        <button class="site-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="site-menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span data-menu-label>Menu</span>
+        </button>
+        <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About &amp; Governance</a>
+          <a href="ai-solutions.html" aria-current="page">AI Solutions</a>
+          <a href="consultancy.html">Consultancy</a>
+          <a href="programs.html">Programs &amp; Impact</a>
+          <a href="#demo" class="site-nav-cta">Request a demo</a>
+        </nav>
+      </div>
+    </header>
     <main class="w-full min-h-screen bg-background text-foreground font-sans">
       <!-- AI & Digital Health Solutions Directory (Start of Page, 2x5 Colorful Grid) -->
       <section id="ai-directory" class="bg-[#f8fafc] border-b border-border">
@@ -783,7 +802,20 @@
       </section>
 
       <!-- Footer -->
-      <div id="shared-footer"></div>
+      <footer class="site-footer">
+        <div class="site-footer-inner">
+          <strong>EASE AFRICA — Healthy African Families</strong>
+          <p>Addis Ababa, Ethiopia · <a href="mailto:admin@easeafrica.org.et">admin@easeafrica.org.et</a></p>
+          <nav aria-label="Footer navigation">
+            <a href="about.html">About &amp; Governance</a>
+            <a href="ai-solutions.html">AI Solutions</a>
+            <a href="consultancy.html">Consultancy</a>
+            <a href="programs.html">Programs &amp; Impact</a>
+            <a href="/admin">Portal login</a>
+          </nav>
+          <p>© <span data-current-year>2026</span> EASE AFRICA. All rights reserved.</p>
+        </div>
+      </footer>
 
     </main>
   </div>
