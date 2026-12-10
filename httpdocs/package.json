@@ -2,10 +2,10 @@
   "name": "easeafrica-website-backend",
   "version": "2.0.0",
   "description": "EASE AFRICA Official Multipage Website and Node.js Backend API for Form Processing",
-  "main": "secure/server.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node secure/server.js",
-    "dev": "node --watch secure/server.js"
+    "start": "node httpdocs/server.js",
+    "dev": "node --watch httpdocs/server.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
